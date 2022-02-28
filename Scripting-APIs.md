@@ -91,7 +91,7 @@ while i < a {
 **process_result_get(process): string**\
 // Stop all animations.\
 **sprite_animation_stop_all**\
-// Load a model (supports X3D, Spine, images, glTF, Cocos2D, Starling)
+// Load a model (supports X3D, Spine, images, glTF, Cocos2D, Starling)\
 **sprite_load(sprite: string)**\
 // Set animation's interval in seconds.\
 **sprite_animation_speed_set(animation_name: string; total_time: number)**\
