@@ -1,18 +1,18 @@
 ## Basic syntax:
 **Variable declarations:**
 ```
-a = 5\
-b = 'a string'\
-c = array(1, 2, 3)\
+a = 5
+b = 'a string'
+c = array(1, 2, 3)
 d = c[2]
 ```
 
 **Statements:**
 ```
-expressions = a + b * c / d + (5 - 2)\
+expressions = a + b * c / d + (5 - 2)
 string_concat = 'a string ' + "another string"
-and = a & b\
-or = a | b\
+and = a & b
+or = a | b
 not = !a
 ```
 
