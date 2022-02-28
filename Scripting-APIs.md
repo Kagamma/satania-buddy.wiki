@@ -1,5 +1,5 @@
 ## Basic syntax:
-**Variable declarations:**\
+**Variable declarations:**
 ```
 a = 5\
 b = 'a string'\
@@ -7,7 +7,7 @@ c = array(1, 2, 3)\
 d = c[2]
 ```
 
-**Statements:**\
+**Statements:**
 ```
 expressions = a + b * c / d + (5 - 2)\
 string_concat = 'a string ' + "another string"
@@ -16,7 +16,7 @@ or = a | b\
 not = !a
 ```
 
-**If block**\
+**If block**
 ```
 if (a < b) & (c < d) {
   // Do something
@@ -134,4 +134,4 @@ while i < a {
 // Returns true if Satania is succeeded in loading emails.\
 **email_is_success: boolean**\
 // Returns true if IMAP is configured in Settings.\
-**email_is_configured: boolean**\
+**email_is_configured: boolean**
