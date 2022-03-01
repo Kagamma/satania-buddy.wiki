@@ -83,12 +83,12 @@ while i < a {
 ## Satania-specific functions:
 // Tells Satania to talk.\
 **talk(message: string)**\
-// Run a process by name.\
+// Run a process by name. Returns the same parameter pass to the function.\
 **process_run(process: string): string**\
 // Check if a process is running by Satania.\
-**process_is_running: boolean**\
+**process_is_running(process: string): boolean**\
 // Returns process's output pipeline.\
-**process_result_get(process): string**\
+**process_result_get(process: string): string**\
 // Stop all animations.\
 **sprite_animation_stop_all**\
 // Load a model (supports X3D, Spine, images, glTF, Cocos2D, Starling)\
