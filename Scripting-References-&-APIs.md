@@ -140,6 +140,6 @@ while i < a {
 // Returns true if Satania is succeeded in loading emails.\
 **email_is_success: boolean**\
 // Returns true if IMAP is configured in Settings.\
-**email_is_configured: boolean**
+**email_is_configured: boolean**\
 // Play a sound in _sounds_ directory.\
 **sound_play(sound_name: string)**
