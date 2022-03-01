@@ -1,4 +1,4 @@
-Currently Satania supports 2 types of alarm:\
+Currently Satania supports 2 types of alarm:
 * Alarm: Self-explain. 
 * Reminder: A one-time alarm that can be set to run after meeting the condition. Automatically remove once it's executed.
 
