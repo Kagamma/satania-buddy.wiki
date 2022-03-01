@@ -142,4 +142,6 @@ while i < a {
 // Returns true if IMAP is configured in Settings.\
 **email_is_configured: boolean**\
 // Play a sound in _sounds_ directory.\
-**sound_play(sound_name: string)**
+**sound_play(sound_name: string)**\
+// Open an URL using default web browser.\
+**url_open(url: string)**
