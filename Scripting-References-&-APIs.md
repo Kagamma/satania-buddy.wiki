@@ -83,6 +83,8 @@ while i < a {
 ## Satania-specific functions:
 // Tells Satania to talk.\
 **talk(message: string)**\
+// Show a notification at top-left of the screen.\
+**notify(message: string)**\
 // Run a process by name. Returns the same parameter pass to the function.\
 **process_run(process: string): string**\
 // Check if a process is running by Satania.\
@@ -103,6 +105,10 @@ while i < a {
 **sprite_animation_stop(animation_name: string)**\
 // Scale the sprite.\
 **sprite_scale_set(scale: number)**\
+// Set sprite visibility
+**sprite_visible_set(visible: boolean)**\
+// Get sprite visibility
+**sprite_visible_get: boolean**\
 // Returns true if Sit on Window is turned on.\
 **is_sow: boolean**\
 // Returns true if Fanservice is turned on.\
@@ -135,3 +141,5 @@ while i < a {
 **email_is_success: boolean**\
 // Returns true if IMAP is configured in Settings.\
 **email_is_configured: boolean**
+// Play a sound in _sounds_ directory.\
+**sound_play(sound_name: string)**
