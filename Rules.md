@@ -1,4 +1,4 @@
-Rules allows you to assign commands (by using patterns) to Satania. You then command her either via Chat, or via Speech Recognition. She will pick one of the responses that closely match the pattern.
+Rules allows you to assign commands (by using patterns) to Satania. You then command her either via Chat, or via Speech Recognition. She will randomly pick one of the responses that closely match the patterns in tag.
 
 ![image](https://user-images.githubusercontent.com/7451778/156146249-3d806bfd-2564-45b7-bcc2-63719640dcf5.png)
 
