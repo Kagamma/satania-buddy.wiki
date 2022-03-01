@@ -105,9 +105,9 @@ while i < a {
 **sprite_animation_stop(animation_name: string)**\
 // Scale the sprite.\
 **sprite_scale_set(scale: number)**\
-// Set sprite visibility
+// Set sprite visibility\
 **sprite_visible_set(visible: boolean)**\
-// Get sprite visibility
+// Get sprite visibility\
 **sprite_visible_get: boolean**\
 // Returns true if Sit on Window is turned on.\
 **is_sow: boolean**\
