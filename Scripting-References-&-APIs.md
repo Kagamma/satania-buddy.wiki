@@ -60,6 +60,10 @@ while i < a {
 **string_split(s, delimiter: string): array**\
 // Find location of substring in a string.\
 **string_find(s, subs: string): number**\
+// Delete substring in a string.\
+**string_delete(s: string; index, count: number): string**\
+// Replace all old with new.\
+**string_replace(s, old, new: string): string**\
 // Returns system's ticks, in miliseconds.\
 **ticks: number**\
 // Returns random decimal range from 0 to n-1\
@@ -143,5 +147,17 @@ while i < a {
 **email_is_configured: boolean**\
 // Play a sound in _sounds_ directory.\
 **sound_play(sound_name: string)**\
+// Set chat mode:\
+// - CHATMODE_CHAT\
+// - CHATMODE_SEARCH: Next chat will open search engine. Return to CHATMODE_CHAT after that.\
+**chatmode_set(chatmode: number)**\
 // Open an URL using default web browser.\
-**url_open(url: string)**
+**url_open(url: string)**\
+// Retrieve HTML from URL.\
+**url_get(url: string): string**\
+// Check if url_get is finished.\
+**url_is_success(url: string): boolean**\
+// Get HTML result from url_get.\
+**url_result_get(url: string): string**\
+// Extract data from HTML string.\
+**url_query(data, xpath: string): array**
