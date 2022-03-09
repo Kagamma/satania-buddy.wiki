@@ -3,7 +3,7 @@
 ```
 a = 5
 b = 'a string'
-c = array(1, 2, 3)
+c = array(4)
 d = c[2]
 ```
 
@@ -50,8 +50,8 @@ while i < a {
 **wait(seconds: number)**\
 // Quit the script and returns to main process. When the process execute the script in next frame, it will continue at where yield's called.\
 **yield**\
-// Create a new array from list of arguments.\
-**array(args): array**\
+// Create a new array.\
+**array(size): array**\
 // Returns length of string/array.\
 **length(a: array/string)**\
 // grep a string\
