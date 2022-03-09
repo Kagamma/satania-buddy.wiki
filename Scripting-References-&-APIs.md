@@ -1,3 +1,6 @@
+## Variable types:
+string, number/boolean, array
+
 ## Basic syntax:
 **Variable declarations:**
 ```
