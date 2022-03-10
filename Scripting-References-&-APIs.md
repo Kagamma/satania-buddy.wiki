@@ -61,12 +61,12 @@ for i = 4 downto 0 {
 // Convert s to number.\
 **number(s: string): number**\
 // Convert words to array of numbers.\
-// - Input: two thousands five hundreds kg of stones arrived at ten o'clock
-// - Output: [2500, 10]
+// - Input: two thousands five hundreds kg of stones arrived at ten o'clock\
+// - Output: [2500, 10]\
 **numbers(s: string): array**\
 // Convert words to array of numbers represent month.\
-// - Input: february and november
-// - Output: [2, 11]
+// - Input: february and november\
+// - Output: [2, 11]\
 **months(s: string): array**\
 // Wait in seconds. This won't block the main process.\
 **wait(seconds: number)**\
