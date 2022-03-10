@@ -44,11 +44,30 @@ while i < a {
 }
 ```
 
+**For block**
+```
+for i = 0 to 4 {
+  break
+}
+
+for i = 4 downto 0 {
+  break
+}
+```
+
 ## Common functions:
 // Convert n to string.\
 **string(n: number): string**\
 // Convert s to number.\
 **number(s: string): number**\
+// Convert words to array of numbers.\
+// - Input: two thousands five hundreds kg of stones arrived at ten o'clock
+// - Output: [2500, 10]
+**numbers(s: string): array**\
+// Convert words to array of numbers represent month.\
+// - Input: february and november
+// - Output: [2, 11]
+**months(s: string): array**\
 // Wait in seconds. This won't block the main process.\
 **wait(seconds: number)**\
 // Quit the script and returns to main process. When the process execute the script in next frame, it will continue at where yield's called.\
@@ -58,7 +77,7 @@ while i < a {
 // Returns length of string/array.\
 **length(a: array/string)**\
 // grep a string\
-**string_grep(s, subs: string): string**\
+**string_grep(s: string; subs: strings): string**\
 // Split a string into multiple parts.\
 **string_split(s, delimiter: string): array**\
 // Find location of substring in a string.\
@@ -69,6 +88,24 @@ while i < a {
 **string_replace(s, old, new: string): string**\
 // Returns system's ticks, in miliseconds.\
 **ticks: number**\
+// Return current time.\
+**dt_now: number**\
+// Return year.\
+**dt_year_get(dt: number): number**\
+// Return month.\
+**dt_month_get(dt): number**\
+// Return day.\
+**dt_day_get(dt): number**\
+// Return hour.\
+**dt_hour_get(dt): number**\
+// Return minute.\
+**dt_minute_get(dt): number**\
+// Increase dt by number of days.\
+**dt_day_add(dt, days: number): number**\
+// Encode date from year, month and day.\
+**dt_date_set(year, month, day: number): number**\
+// Encode time from hour, minute, second and milisecond.\
+**dt_time_set(hour, minute, second, milisecond: number): number**\
 // Returns random decimal range from 0 to n-1\
 **random(n: number): number**\
 // Returns a random number range from 0-1\
@@ -152,8 +189,10 @@ while i < a {
 **sound_play(sound_name: string)**\
 // Set chat mode:\
 // - CHATMODE_CHAT\
-// - CHATMODE_SEARCH: Next chat will open search engine. Return to CHATMODE_CHAT after that.\
-**chatmode_set(chatmode: number)**\
+// - CHATMODE_SCRIPT: Tell Satania we will process chat messages in script.\
+**chat_mode_set(chatmode: number)**\
+// Get chat result, from Speech Recognition or from Chat dialog.\
+**chat_result_get**\
 // Open an URL using default web browser.\
 **url_open(url: string)**\
 // Retrieve HTML from URL.\
