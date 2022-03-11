@@ -5,7 +5,7 @@ Rules allows you to assign commands (by using patterns) to Satania. You then com
 1. Adds a new rule.
 2. Tells Satania to learn the newly added/modified patterns. This action also save rules.
 3. Save rules.
-4. Tag name. Must have unique.
+4. Tag name. Must be unique.
 5. Remove tag.
 6. Adds a new pattern. More patterns usually result in more accurate inference, but take longer to learn.
 7. Pattern text.
