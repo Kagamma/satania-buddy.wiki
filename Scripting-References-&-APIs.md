@@ -73,7 +73,7 @@ for i = 4 downto 0 {
 // Quit the script and returns to main process. When the process execute the script in next frame, it will continue at where yield's called.\
 **yield**\
 // Create a new array.\
-**array(size): array**\
+**array(size: number): array**\
 // Returns length of string/array.\
 **length(a: array/string)**\
 // grep a string\
@@ -210,4 +210,5 @@ for i = 4 downto 0 {
 // - CHATMODE_SCRIPT: Tell Satania we will process chat messages in script.\
 **chat_mode_set(chatmode: number)**\
 // Get chat result, from Speech Recognition or from Chat dialog.\
-**chat_result_get**
+// The chat state will be cleared once this function is called, so make sure to save the results somewhere.\
+**chat_result_get: string**
