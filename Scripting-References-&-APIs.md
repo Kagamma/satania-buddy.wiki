@@ -130,7 +130,17 @@ for i = 4 downto 0 {
 **tan(n: number): number**\
 **cot(n: number): number**\
 **min(n1, n2: number): number**\
-**max(n1, n2: number): number**
+**max(n1, n2: number): number**\
+// Open an URL using default web browser.\
+**url_open(url: string)**\
+// Retrieve HTML from URL.\
+**url_get(url: string): string**\
+// Check if url_get is finished.\
+**url_is_success(url: string): boolean**\
+// Get HTML result from url_get.\
+**url_result_get(url: string): string**\
+// Extract data from HTML string.\
+**url_query(data, xpath: string): array**
 
 ## Satania-specific functions:
 // Tells Satania to talk.\
@@ -200,14 +210,4 @@ for i = 4 downto 0 {
 // - CHATMODE_SCRIPT: Tell Satania we will process chat messages in script.\
 **chat_mode_set(chatmode: number)**\
 // Get chat result, from Speech Recognition or from Chat dialog.\
-**chat_result_get**\
-// Open an URL using default web browser.\
-**url_open(url: string)**\
-// Retrieve HTML from URL.\
-**url_get(url: string): string**\
-// Check if url_get is finished.\
-**url_is_success(url: string): boolean**\
-// Get HTML result from url_get.\
-**url_result_get(url: string): string**\
-// Extract data from HTML string.\
-**url_query(data, xpath: string): array**
+**chat_result_get**
