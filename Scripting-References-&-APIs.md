@@ -67,7 +67,7 @@ for i = 4 downto 0 {
 // Convert words to array of numbers represent month.\
 // - Input: february and november\
 // - Output: [2, 11]\
-**months(s: string): array**\
+**months_to_numbers(s: string): array**\
 // Wait in seconds. This won't block the main process.\
 **wait(seconds: number)**\
 // Quit the script and returns to main process. When the process execute the script in next frame, it will continue at where yield's called.\
@@ -86,6 +86,10 @@ for i = 4 downto 0 {
 **string_delete(s: string; index, count: number): string**\
 // Replace all old with new.\
 **string_replace(s, old, new: string): string**\
+// Returns uppercase string.\
+**string_uppercase(s: string): string**\
+// Returns lowercase string.\
+**string_lowercase(s: string): string**\
 // Returns system's ticks, in miliseconds.\
 **ticks: number**\
 // Return current time.\
@@ -102,6 +106,10 @@ for i = 4 downto 0 {
 **dt_minute_get(dt): number**\
 // Increase dt by number of days.\
 **dt_day_add(dt, days: number): number**\
+// Increase dt by number of months.\
+**dt_month_add(dt, months: number): number**\
+// Increase dt by number of years.\
+**dt_year_add(dt, years: number): number**\
 // Encode date from year, month and day.\
 **dt_date_set(year, month, day: number): number**\
 // Encode time from hour, minute, second and milisecond.\
