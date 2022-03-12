@@ -2,12 +2,13 @@
 string, number/boolean, array
 
 ## Basic syntax:
-**Variable declarations:**
+**Variable declarations / assignments:**
 ```
-a = 5
-b = 'a string'
-c = array(4)
-d = c[2]
+a = 5 // Assign 5 to a
+b = 'a string' // Assign a string to b
+c = array(4) // Create an array with size of 4
+c[1] = 'another string' // The second element of c contains 'another string'
+b[0] = 'A' // Replace 'a' with 'A' in b string
 ```
 
 **Statements:**
