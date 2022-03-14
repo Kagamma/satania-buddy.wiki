@@ -167,6 +167,22 @@ for i = 4 downto 0 {
 // Extract data from HTML string.\
 **url_query(data, xpath: string): array**
 
+## Email
+// Tells Satania to check for email's connection.\
+**email_load: boolean**\
+// Returns number of unread emails.\
+**email_unseen_count: number**\
+// Get email's sender.\
+**email_sender_get(email_index: number): string**\
+// Get email's subject.\
+**email_subject_get(email_index: number): string**\
+// Returns true if Satania is loading emails.\
+**email_is_loading: boolean**\
+// Returns true if Satania is succeeded in loading emails.\
+**email_is_success: boolean**\
+// Returns true if IMAP is configured in Settings.\
+**email_is_configured: boolean**
+
 ## Satania-specific functions:
 // Tells Satania to talk.\
 **talk(message: string)**\
@@ -214,20 +230,6 @@ for i = 4 downto 0 {
 **scheme_default: string**\
 // Delta Time, in seconds.\
 **delta_time: number**\
-// Tells Satania to check for email's connection.\
-**email_load: boolean**\
-// Returns number of unread emails.\
-**email_unseen_count: number**\
-// Get email's sender.\
-**email_sender_get(email_index: number): string**\
-// Get email's subject.\
-**email_subject_get(email_index: number): string**\
-// Returns true if Satania is loading emails.\
-**email_is_loading: boolean**\
-// Returns true if Satania is succeeded in loading emails.\
-**email_is_success: boolean**\
-// Returns true if IMAP is configured in Settings.\
-**email_is_configured: boolean**\
 // Play a sound in _sounds_ directory.\
 **sound_play(sound_name: string)**\
 // Set chat mode:\
