@@ -75,6 +75,8 @@ for i = 4 downto 0 {
 **yield**\
 // Create a new array.\
 **array(size: number): array**\
+// Create a new array with elements.\
+**array_create(elements: any): array**\
 // Returns length of string/array.\
 **length(a: array/string)**\
 // grep a string\
@@ -132,10 +134,22 @@ for i = 4 downto 0 {
 **cot(n: number): number**\
 **min(n1, n2: number): number**\
 **max(n1, n2: number): number**\
+// Check if a file is exists.\
+**fs_file_exists(filename: string): boolean**\
+// Delete a file.\
+**fs_file_delete(filename: string)**\
+// Get text from clipboard.\
+**clipboard_get: string**\
+// Save content (image, text) from clipboard to a file.\
+**clipboard_to_file(filename: string)**\
 // Open an URL using default web browser.\
 **url_open(url: string)**\
 // Retrieve HTML from URL.\
 **url_get(url: string): string**\
+// Make a POST request to URL.\
+**url_post(url: string; formdata: array): string**\
+// Upload a file to URL.\
+**url_upload(url: string; formdata: array; field, file: string): string**\
 // Check if url_get is finished.\
 **url_is_success(url: string): boolean**\
 // Get HTML result from url_get.\
