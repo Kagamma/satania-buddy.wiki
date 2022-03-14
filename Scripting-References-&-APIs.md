@@ -183,7 +183,7 @@ for i = 4 downto 0 {
 // Returns true if IMAP is configured in Settings.\
 **email_is_configured: boolean**
 
-## Satania-specific functions:
+## Satania-specific functions
 // Tells Satania to talk.\
 **talk(message: string)**\
 // Show a notification at top-left of the screen.\
