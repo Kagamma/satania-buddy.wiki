@@ -61,14 +61,6 @@ for i = 4 downto 0 {
 **string(n: number): string**\
 // Convert s to number.\
 **number(s: string): number**\
-// Convert words to array of numbers.\
-// - Input: two thousands five hundreds kg of stones arrived at ten o'clock\
-// - Output: [2500, 10]\
-**numbers(s: string): array**\
-// Convert words to array of numbers represent month.\
-// - Input: february and november\
-// - Output: [2, 11]\
-**months_to_numbers(s: string): array**\
 // Wait in seconds. This won't block the main process.\
 **wait(seconds: number)**\
 // Quit the script and returns to main process. When the process execute the script in next frame, it will continue at where yield's called.\
@@ -79,6 +71,32 @@ for i = 4 downto 0 {
 **array_create(elements: any): array**\
 // Returns length of string/array.\
 **length(a: array/string)**\
+**random(n: number): number**\
+// Returns a random number range from 0-1\
+**rnd: number**\
+// Get OS name\
+**os: string**\
+**pi: number**\
+// Newline\
+**nl: string**\
+**sign(n: number): number**\
+**round(n: number): number**\
+**sin(n: number): number**\
+**cos(n: number): number**\
+**tan(n: number): number**\
+**cot(n: number): number**\
+**min(n1, n2: number): number**\
+**max(n1, n2: number): number**\
+
+## Strings
+// Convert words to array of numbers.\
+// - Input: two thousands five hundreds kg of stones arrived at ten o'clock\
+// - Output: [2500, 10]\
+**numbers(s: string): array**\
+// Convert words to array of numbers represent month.\
+// - Input: february and november\
+// - Output: [2, 11]\
+**months_to_numbers(s: string): array**\
 // grep a string\
 **string_grep(s: string; subs: strings): string**\
 // Split a string into multiple parts.\
@@ -93,6 +111,9 @@ for i = 4 downto 0 {
 **string_uppercase(s: string): string**\
 // Returns lowercase string.\
 **string_lowercase(s: string): string**\
+// Returns random decimal range from 0 to n-1
+
+## Datetime
 // Returns system's ticks, in miliseconds.\
 **ticks: number**\
 // Return current time.\
@@ -116,33 +137,22 @@ for i = 4 downto 0 {
 // Encode date from year, month and day.\
 **dt_date_set(year, month, day: number): number**\
 // Encode time from hour, minute, second and milisecond.\
-**dt_time_set(hour, minute, second, milisecond: number): number**\
-// Returns random decimal range from 0 to n-1\
-**random(n: number): number**\
-// Returns a random number range from 0-1\
-**rnd: number**\
-// Get OS name\
-**os: string**\
-**pi: number**\
-// Newline\
-**nl: string**\
-**sign(n: number): number**\
-**round(n: number): number**\
-**sin(n: number): number**\
-**cos(n: number): number**\
-**tan(n: number): number**\
-**cot(n: number): number**\
-**min(n1, n2: number): number**\
-**max(n1, n2: number): number**\
+**dt_time_set(hour, minute, second, milisecond: number): number**
+
+## File system
 // Check if a file is exists.\
 **fs_file_exists(filename: string): boolean**\
 // Delete a file.\
 **fs_file_delete(filename: string)**\
-// Get text from clipboard.\
+// Get text from clipboard.
+
+## Clipboard:
 **clipboard_get: string**\
 // Save content (image, text) from clipboard to a file.\
 **clipboard_to_file(filename: string)**\
-// Open an URL using default web browser.\
+// Open an URL using default web browser.
+
+## HTTP requests:
 **url_open(url: string)**\
 // Retrieve HTML from URL.\
 **url_get(url: string): string**\
