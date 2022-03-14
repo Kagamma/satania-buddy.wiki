@@ -16,6 +16,9 @@
 ### Open default web browser, with google as default page
 - Open browser
 
+### Search, using google
+- Find me something
+
 ### Reverse image search, using Yandex
 - Search for image
 - Look for image
