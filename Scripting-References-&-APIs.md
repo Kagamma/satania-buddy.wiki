@@ -1,7 +1,7 @@
-## Variable types:
+## Variable types
 string, number/boolean, array
 
-## Basic syntax:
+## Basic syntax
 **Variable declarations / assignments:**
 ```
 a = 5 // Assign 5 to a
@@ -11,7 +11,7 @@ c[1] = 'another string' // The second element of c contains 'another string'
 b[0] = 'A' // Replace 'a' with 'A' in b string
 ```
 
-**Statements:**
+**Statements**
 ```
 expressions = a + b * c / d + (5 - 2)
 string_concat = 'a string ' + "another string"
@@ -56,7 +56,7 @@ for i = 4 downto 0 {
 }
 ```
 
-## Common functions:
+## Common functions
 // Convert n to string.\
 **string(n: number): string**\
 // Convert s to number.\
@@ -146,13 +146,13 @@ for i = 4 downto 0 {
 **fs_file_delete(filename: string)**\
 // Get text from clipboard.
 
-## Clipboard:
+## Clipboard
 **clipboard_get: string**\
 // Save content (image, text) from clipboard to a file.\
 **clipboard_to_file(filename: string)**\
 // Open an URL using default web browser.
 
-## HTTP requests:
+## HTTP requests
 **url_open(url: string)**\
 // Retrieve HTML from URL.\
 **url_get(url: string): string**\
