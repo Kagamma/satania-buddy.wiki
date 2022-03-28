@@ -63,6 +63,8 @@ for i = 4 downto 0 {
 ```
 fn foo {
   talk('Hello')
+  return
+  talk("This text won't show on screen")
 }
 
 fn add(a, b) {
@@ -73,7 +75,7 @@ foo
 c = add(5, 3)
 ```
 - _Currently function's variables are treated as global variables. This allows a much simpler virtual machine implementation in exchange for not able to perform recursions_
-- _Unlike C, you need to assign return values to `result`_
+- _Unlike C, you need to assign return values to_ `result`
 
 ## Common functions
 // Convert n to string.\
