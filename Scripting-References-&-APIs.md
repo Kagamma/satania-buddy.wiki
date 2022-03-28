@@ -13,13 +13,13 @@ c = array(4) // Create an empty array with size of 4
 d = [2, 3, 4, 'a string', 'another string'] // Create an array with 5 items
 c[1] = 'another string' // The second element of c contains 'another string'
 b[0] = 'A' // Replace 'a' with 'A' in b string
-e = c + d // concat 2 arrays c and d
 ```
 
 **Statements**
 ```
 expressions = a + b * c / d + (5 - 2)
 string_concat = 'a string ' + "another string"
+array_concat = [1, 2, 'pine'] + [5, 7]
 and = a & b
 or = a | b
 not = !a
