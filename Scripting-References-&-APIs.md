@@ -1,3 +1,6 @@
+## Include other scripts
+#include 'data/scripts/common.evil'
+
 ## Variable types
 string, number/boolean, array
 
@@ -69,7 +72,8 @@ fn add(a, b) {
 foo
 c = add(5, 3)
 ```
-_Currently function's variables are treated as global variables. This allows a much simpler virtual machine implementation in exchange for not able to perform recursions_
+- _Currently function's variables are treated as global variables. This allows a much simpler virtual machine implementation in exchange for not able to perform recursions_
+- _Unlike C, you need to assign return values to `result`_
 
 ## Common functions
 // Convert n to string.\
