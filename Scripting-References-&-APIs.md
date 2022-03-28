@@ -69,7 +69,7 @@ fn add(a, b) {
 foo
 c = add(5, 3)
 ```
-_**Currently function's variables are treated as global variables. This allows a much simpler virtual machine implementation in exchange for not able to perform recursions.**_
+_Currently function's variables are treated as global variables. This allows a much simpler virtual machine implementation in exchange for not able to perform recursions_
 
 ## Common functions
 // Convert n to string.\
