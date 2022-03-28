@@ -56,6 +56,21 @@ for i = 4 downto 0 {
 }
 ```
 
+**Function declaration**
+```
+fn foo {
+  talk('Hello')
+}
+
+fn add(a, b) {
+  result = a + b
+}
+
+foo
+c = add(5, 3)
+```
+_**Currently function's variables are treated as global variables. This allows a much simpler virtual machine implementation in exchange for not able to perform recursions.**_
+
 ## Common functions
 // Convert n to string.\
 **string(n: number): string**\
