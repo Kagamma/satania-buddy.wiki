@@ -218,7 +218,7 @@ c = add(5, 3)
 **process_result_get(process: string): string**\
 // Stop all animations.\
 **sprite_animation_stop_all**\
-// Load a model (supports X3D, Spine, images, glTF, Cocos2D, Starling)\
+// Load a model (supports X3D, Spine, images, glTF, Cocos2D, Starling) in _data/sprites/<skin>_\
 **sprite_load(sprite: string)**\
 // Set animation's interval in seconds.\
 **sprite_animation_speed_set(animation_name: string; total_time: number)**\
@@ -246,7 +246,7 @@ c = add(5, 3)
 **flag_get(flag: string): string**\
 // Get a flag from configs.json.\
 **flag_set(flag: string; value: string)**\
-// Load an .evil scheme file. This will also stop the current script.\
+// Load an .evil scheme file in _data/scripts/<skin>_. This will also stop the current script.\
 **scheme_load(scheme_name: string)**\
 // Returns Default Evil Script.\
 **scheme_default: string**\
