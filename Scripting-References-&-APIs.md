@@ -80,6 +80,8 @@ c = add(5, 3)
 - _Unlike C, you need to assign return values to_ `result`
 
 ## Common functions
+// Returns type of variable.\
+**typeof(v: any): string**\
 // Convert n to string.\
 **string(n: number): string**\
 // Convert s to number.\
