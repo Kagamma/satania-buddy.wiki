@@ -136,7 +136,8 @@ c = add(5, 3)
 **string_uppercase(s: string): string**\
 // Returns lowercase string.\
 **string_lowercase(s: string): string**\
-// Returns random decimal range from 0 to n-1
+// Returns array of matched string + matched location.\
+**string_find_regex(s, regex: string): array**
 
 ## Datetime
 // Returns system's ticks, in miliseconds.\
