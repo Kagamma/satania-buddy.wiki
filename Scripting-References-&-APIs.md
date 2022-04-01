@@ -92,7 +92,7 @@ c = add(5, 3)
 **yield**\
 // Create a new array.\
 **array(size: number): array**\
-// Create a new array with elements.\
+// Create a new array with elements. This function is comparable to [] syntax.\
 **array_create(elements: any): array**\
 // Returns length of string/array.\
 **length(a: array/string)**\
