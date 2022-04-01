@@ -46,4 +46,6 @@ There're however a few limitations that you need to aware when choosing a format
 - `talking-loop` is used when character is talking.
 - `talking-finish` is used when character is done talking. This is usually used to set the lips close in skeletal models.
 
+You can of course change these default talking animations, see `sprite_animation_talk_set` in [Scripting References & APIs](https://github.com/Kagamma/satania-buddy/wiki/Scripting-References-&-APIs)
+
 If you use 3D / 2D skeletal model formats, then you can create a `touch` bone. This bone is used by the app to create a small area which you can use your mouse cursor to right click, or to drag your character around. If no `touch` bone is found (2D spritesheets), then the area will be around your character's pivot.
