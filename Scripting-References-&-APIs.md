@@ -227,6 +227,7 @@ c = add(5, 3)
 // Set animation's interval in seconds.\
 **sprite_animation_speed_set(animation_name: string; total_time: number)**\
 // Play an animation by name\
+// For skeletal animations, the animations are not override each other so you can play multiple animations at once.\
 **sprite_animation_play(animation_name: string; loop: boolean = false)**\
 // Returns true if animation is playing.\
 **sprite_animation_is_playing(animation_name: string): boolean**\
