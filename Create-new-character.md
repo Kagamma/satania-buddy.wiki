@@ -42,7 +42,7 @@ There're however a few limitations that you need to aware when choosing a format
 - 2D skeletal is the recommend way to create characters for `satania-buddy`. This is how I created `satania`, although the downside is that `Spine` is not free. You can also try `Dragon Bones`, which is a free alternative to Spine and can export data in Spine JSON format.
 
 ## Prepare animations
-`satania-buddy` expects a few default animations:
+`satania-buddy` expects these default animations:
 - `talking-loop` is used when character is talking.
 - `talking-finish` is used when character is done talking. This is usually used to set the lips close in skeletal models.
 
