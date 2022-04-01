@@ -34,7 +34,7 @@ Any scripts in `system` is used by the app. Currently the app expects `loading-s
 `satania-buddy` uses [Castle Game Engine](https://castle-engine.io/) (CGE) as rendering engine, thus it can uses all CGE's [supported formats](https://castle-engine.io/creating_data_model_formats.php). In particular you can:
 - Use any supported 3D model formats: `glTF`, `X3D`, `VRML`, ...
 - Use any supported 2D skeletal formats: `Spine JSON`
-- Use any supported 2D spritesheets formats: `Cocos2D`, `Starling`
+- Use any supported 2D spritesheet formats: `Cocos2D`, `Starling`
 
 There're however a few limitations that you need to aware when choosing a format:
 - CGE doesn't support GPU skinning, so high-poly 3D models are not recommended at the moment, although it is planned to add support for GPU skinning in near future: https://forum.castle-engine.io/t/joint-bone-controlled-mesh-animation/546/2
