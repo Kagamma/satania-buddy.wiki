@@ -2,7 +2,7 @@
 
 You can create your own character in `satania-buddy`.
 
-Characters are defined by directories of the same name in `data/scripts` and `data/sprites`. To help you start, a simple `template` is available for you to play with. It's contents looks like this:
+Characters are defined by directories of the same name in `data/scripts` and `data/sprites`, which can be switched in `Settings`. To help you start, a simple `template` character is available for you to play with. It's contents looks like this:
 ```
 scripts
   template
