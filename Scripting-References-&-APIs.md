@@ -232,6 +232,8 @@ c = add(5, 3)
 **sprite_animation_is_playing(animation_name: string): boolean**\
 // Stop an animation.\
 **sprite_animation_stop(animation_name: string)**\
+// Set default talking animations.\
+**sprite_animation_talk_set(loop, finish: string)**\
 // Scale the sprite.\
 **sprite_scale_set(scale: number)**\
 // Set sprite visibility\
