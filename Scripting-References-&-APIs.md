@@ -1,3 +1,8 @@
+## Hello World
+```
+talk('Hello, World!')
+```
+
 ## Include other scripts
 #include 'data/scripts/common.evil'
 
