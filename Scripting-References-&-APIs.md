@@ -58,10 +58,14 @@ while i < a {
 **For block**
 ```
 for i = 0 to 4 {
+  if i < 2
+    continue
   break
 }
 
 for i = 4 downto 0 {
+  if i > 2
+    continue
   break
 }
 ```
