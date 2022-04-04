@@ -103,6 +103,8 @@ c = add(5, 3)
 **array(size: number): array**\
 // Create a new array with elements. This function is comparable to [] syntax.\
 **array_create(elements: any): array**\
+// Delete array elements.\
+**array_delete(a: array; index, count: number): array**\
 // Returns length of string/array.\
 **length(a: array/string)**\
 **random(n: number): number**\
@@ -188,6 +190,11 @@ c = add(5, 3)
 // Open an URL using default web browser.
 
 ## HTTP requests
+// Encode URL element.\
+**url_encode(s: string): string**\
+// Decode URL element.\
+**url_decode(s: string): string**\
+// Retrieve HTML from URL.\
 **url_open(url: string)**\
 // Retrieve HTML from URL.\
 **url_get(url: string): string**\
