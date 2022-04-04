@@ -105,7 +105,7 @@ c = add(5, 3)
 **array_create(elements: any): array**\
 // Delete array elements.\
 **array_delete(a: array; index, count: number): array**\
-// Returns length of string (in bytes) or array.\
+// Returns length of string or array.\
 **length(a: array/string)**\
 **random(n: number): number**\
 // Returns a random number range from 0-1\
