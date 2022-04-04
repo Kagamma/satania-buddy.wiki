@@ -137,6 +137,10 @@ c = add(5, 3)
 **string_length(a: string): number**\
 // Access UTF8 character at index.\
 **string_at(a: string; index: number): string**\
+// Insert a string at index.\
+**string_insert(source, substring: string; index: number): string**\
+// Delete part of a string at index.\
+**string_insert(source: string; index, count: number): string**\
 // grep a string\
 **string_grep(s: string; subs: array of strings): string**\
 // Split a string into multiple parts.\
