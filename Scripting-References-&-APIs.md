@@ -124,6 +124,12 @@ c = add(5, 3)
 **min(n1, n2: number): number**\
 **max(n1, n2: number): number**\
 
+## Buffers (raw byte strings)
+// Returns length of a buffer.\
+**buffer_length(a: string): number**\
+// Get buffer element at index.\
+**buffer_get(a: string; index: number): number**
+
 ## Strings
 // Convert words to array of numbers.\
 // - Input: two thousands five hundreds kg of stones arrived at ten o'clock\
@@ -133,10 +139,6 @@ c = add(5, 3)
 // - Input: february and november\
 // - Output: [2, 11]\
 **months_to_numbers(s: string): array**\
-// Returns length of UTF8 string.\
-**string_length(a: string): number**\
-// Access UTF8 character at index.\
-**string_at(a: string; index: number): string**\
 // Insert a string at index.\
 **string_insert(source, substring: string; index: number): string**\
 // Delete part of a string at index.\
