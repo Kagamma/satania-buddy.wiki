@@ -138,11 +138,11 @@ c = add(5, 3)
 // Access UTF8 character at index.\
 **string_at(a: string; index: number): string**\
 // grep a string\
-**string_grep(s: string; subs: strings): string**\
+**string_grep(s: string; subs: array of strings): string**\
 // Split a string into multiple parts.\
 **string_split(s, delimiter: string): array**\
 // Find location of substring in a string.\
-**string_find(s, subs: string): number**\
+**string_find(s, sub: string): number**\
 // Delete substring in a string.\
 **string_delete(s: string; index, count: number): string**\
 // Replace all old with new.\
