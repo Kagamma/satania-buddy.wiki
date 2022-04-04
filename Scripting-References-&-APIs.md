@@ -105,7 +105,7 @@ c = add(5, 3)
 **array_create(elements: any): array**\
 // Delete array elements.\
 **array_delete(a: array; index, count: number): array**\
-// Returns length of string/array.\
+// Returns length of string (in bytes) or array.\
 **length(a: array/string)**\
 **random(n: number): number**\
 // Returns a random number range from 0-1\
@@ -133,6 +133,10 @@ c = add(5, 3)
 // - Input: february and november\
 // - Output: [2, 11]\
 **months_to_numbers(s: string): array**\
+// Returns length of UTF8 string.\
+**string_length(a: string): number**\
+// Access UTF8 character at index.\
+**string_at(a: string; index: number): string**\
 // grep a string\
 **string_grep(s: string; subs: strings): string**\
 // Split a string into multiple parts.\
