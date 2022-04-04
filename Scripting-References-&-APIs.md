@@ -141,15 +141,13 @@ c = add(5, 3)
 **months_to_numbers(s: string): array**\
 // Insert a string at index.\
 **string_insert(source, substring: string; index: number): string**\
-// Delete part of a string at index.\
-**string_insert(source: string; index, count: number): string**\
 // grep a string\
 **string_grep(s: string; subs: array of strings): string**\
 // Split a string into multiple parts.\
 **string_split(s, delimiter: string): array**\
 // Find location of substring in a string.\
 **string_find(s, sub: string): number**\
-// Delete substring in a string.\
+// Delete part of a string at index.\
 **string_delete(s: string; index, count: number): string**\
 // Replace all old with new.\
 **string_replace(s, old, new: string): string**\
