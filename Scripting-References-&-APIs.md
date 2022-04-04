@@ -130,7 +130,7 @@ c = add(5, 3)
 // Get buffer element at index.\
 **buffer_get(a: string; index: number): number**
 
-## Strings
+## Strings (UTF-8)
 // Convert words to array of numbers.\
 // - Input: two thousands five hundreds kg of stones arrived at ten o'clock\
 // - Output: [2500, 10]\
