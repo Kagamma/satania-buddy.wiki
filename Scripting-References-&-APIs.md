@@ -261,7 +261,7 @@ c = add(5, 3)
 // Stop an animation.\
 **sprite_animation_stop(animation_name: string)**\
 // Set default talking animations.\
-// _random_script_files is optional, which indicates which script to run when start talking_
+// _random_script_files is optional, which indicates which script to run when start talking_\
 **sprite_animation_talk_set(loop, finish: string; random_script_files: array of strings)**\
 // Scale the sprite.\
 **sprite_scale_set(scale: number)**\
