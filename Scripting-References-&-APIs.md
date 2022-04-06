@@ -155,6 +155,9 @@ c = add(5, 3)
 **string_uppercase(s: string): string**\
 // Returns lowercase string.\
 **string_lowercase(s: string): string**\
+// Replace a string with contents from array
+// Example: string_format('{0} is {1} gold', ['Key', 500]) => Key is 500 gold
+**string_format(s: string; subs: array): string
 // Returns array of matched string + matched location.\
 **string_find_regex(s, regex: string): array**
 
