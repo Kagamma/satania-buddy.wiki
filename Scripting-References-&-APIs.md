@@ -155,9 +155,9 @@ c = add(5, 3)
 **string_uppercase(s: string): string**\
 // Returns lowercase string.\
 **string_lowercase(s: string): string**\
-// Replace a string with contents from array
-// Example: string_format('{0} is {1} gold', ['Key', 500]) => Key is 500 gold
-**string_format(s: string; subs: array): string
+// Replace a string with contents from array\
+// Example: string_format('{0} is {1} gold', ['Key', 500]) => Key is 500 gold\
+**string_format(s: string; subs: array): string**\
 // Returns array of matched string + matched location.\
 **string_find_regex(s, regex: string): array**
 
@@ -261,7 +261,8 @@ c = add(5, 3)
 // Stop an animation.\
 **sprite_animation_stop(animation_name: string)**\
 // Set default talking animations.\
-**sprite_animation_talk_set(loop, finish: string)**\
+// _random_anim is optional, which indicates which animations to play when start talking_
+**sprite_animation_talk_set(loop, finish: string; random_anim: array of strings)**\
 // Scale the sprite.\
 **sprite_scale_set(scale: number)**\
 // Set sprite visibility\
