@@ -31,7 +31,7 @@ Any scripts in `system` is used by the app. Currently the app expects `loading-s
 `sprites.plist` and `sprites.png` are character's spritesheet in Cocos2D format.
 
 ## Supported sprite data formats
-`satania-buddy` uses [Castle Game Engine](https://castle-engine.io/) (CGE) as rendering engine, thus it can uses all CGE's [supported formats](https://castle-engine.io/creating_data_model_formats.php). In particular you can:
+`satania-buddy` uses [Castle Game Engine](https://castle-engine.io/) (CGE) as rendering engine, thus it can use all CGE's [supported formats](https://castle-engine.io/creating_data_model_formats.php). In particular you can:
 - Use any supported 3D model formats: `glTF`, `X3D`, `VRML`, ...
 - Use any supported 2D skeletal formats: `Spine JSON`
 - Use any supported 2D spritesheet formats: `Cocos2D`, `Starling`
