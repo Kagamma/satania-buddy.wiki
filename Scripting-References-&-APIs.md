@@ -192,20 +192,19 @@ c = add(5, 3)
 **fs_file_exists(filename: string): boolean**\
 // Delete a file.\
 **fs_file_delete(filename: string)**\
-// Get text from clipboard.
 
 ## Clipboard
+// Get text from clipboard.
 **clipboard_get: string**\
 // Save content (image, text) from clipboard to a file.\
-**clipboard_to_file(filename: string)**\
-// Open an URL using default web browser.
+**clipboard_to_file(filename: string)**
 
 ## HTTP requests
 // Encode URL element.\
 **url_encode(s: string): string**\
 // Decode URL element.\
 **url_decode(s: string): string**\
-// Retrieve HTML from URL.\
+// Open an URL using default web browser.\
 **url_open(url: string)**\
 // Retrieve HTML from URL.\
 **url_get(url: string): string**\
