@@ -194,7 +194,7 @@ c = add(5, 3)
 **fs_file_delete(filename: string)**\
 
 ## Clipboard
-// Get text from clipboard.
+// Get text from clipboard.\
 **clipboard_get: string**\
 // Save content (image, text) from clipboard to a file.\
 **clipboard_to_file(filename: string)**
