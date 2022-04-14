@@ -113,7 +113,6 @@ c = add(5, 3)
 // Get OS name\
 **os: string**\
 **pi: number**\
-// Newline\
 **sign(n: number): number**\
 **round(n: number): number**\
 **sin(n: number): number**\
