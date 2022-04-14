@@ -114,7 +114,6 @@ c = add(5, 3)
 **os: string**\
 **pi: number**\
 // Newline\
-**nl: string**\
 **sign(n: number): number**\
 **round(n: number): number**\
 **sin(n: number): number**\
