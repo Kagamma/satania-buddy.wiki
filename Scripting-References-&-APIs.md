@@ -88,6 +88,12 @@ c = add(5, 3)
 - _Currently function's variables are treated as global variables. This allows a much simpler virtual machine implementation in exchange for not able to perform recursions_
 - _Unlike C, you need to assign return values to_ `result`
 
+## Constants
+**pi: number**\
+**true: number**\
+**false: number**\
+**name: string**
+
 ## Common functions
 // Returns type of variable.\
 **typeof(v: any): string**\
@@ -112,7 +118,6 @@ c = add(5, 3)
 **rnd: number**\
 // Get OS name\
 **os: string**\
-**pi: number**\
 **sign(n: number): number**\
 **round(n: number): number**\
 **sin(n: number): number**\
