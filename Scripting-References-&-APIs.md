@@ -89,7 +89,7 @@ c = add(5, 3)
 - _Unlike C, you need to assign return values to_ `result`
 
 ## Constants
-**pi: number**\
+**PI: number**\
 **true: number**\
 **false: number**\
 **name: string**
@@ -196,6 +196,15 @@ c = add(5, 3)
 // Write text to file. If the file is not exist then create a new file.\
 **fs_file_write(filename, text: string)**\
 // Perform search for files in certain path. Returns array of paths.\
+// List of attributes:\
+// - FA_DIRECTORY\
+// - FA_READONLY\
+// - FA_NORMAL\
+// - FA_ENCRYPTED\
+// - FA_COMPRESSED\
+// - FA_SYMLINK\
+// - FA_SYSFILE\
+// - FA_ANYFILE\
 **fs_file_find_all(path, mask: string; is_subdir: boolean; attribute: number): array**\
 // Check if a file is exists.\
 **fs_file_exists(filename: string): boolean**\
