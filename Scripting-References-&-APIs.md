@@ -192,8 +192,8 @@ List of supported data types:
 **buffer_i64_set(buffer: number; data: number): number**\
 // Write double-type data to buffer.\
 **buffer_f64_set(buffer: number; data: number): number**\
-// Returns pointer point to the first element of the buffer.\
-**ptr(s: string): number**
+// Returns pointer point to the first element of the string.\
+**string_to_buffer(s: string): number**
 
 ## Strings (UTF-8)
 // Convert words to array of numbers.\
