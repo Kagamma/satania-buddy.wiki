@@ -191,6 +191,12 @@ c = add(5, 3)
 **dt_time_set(hour, minute, second, milisecond: number): number**
 
 ## File system
+// Read text from file.\
+**fs_file_read(filename: string): string**\
+// Write text to file. If the file is not exist then create a new file.\
+**fs_file_write(filename, text: string)**\
+// Perform search for files in certain path. Returns array of paths.\
+**fs_file_find_all(path, mask: string; is_subdir: boolean; attribute: number): array**\
 // Check if a file is exists.\
 **fs_file_exists(filename: string): boolean**\
 // Delete a file.\
