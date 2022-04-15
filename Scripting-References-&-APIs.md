@@ -157,23 +157,23 @@ List of supported data types:
 // Returns length of a buffer.\
 **buffer_length(a: string): number**\
 // Get 1-byte unsigned data from buffer at index.\
-**buffer_get_u8(a: string; index: number): number**\
+**buffer_u8_get(a: string; index: number): number**\
 // Get 1-byte data from buffer at index.\
-**buffer_get_i8(a: string; index: number): number**\
+**buffer_i8_get(a: string; index: number): number**\
 // Get 2-byte unsigned data from buffer at index.\
-**buffer_get_u16(a: string; index: number): number**\
+**buffer_u16_get(a: string; index: number): number**\
 // Get 2-byte data from buffer at index.\
-**buffer_get_i16(a: string; index: number): number**\
+**buffer_i16_get(a: string; index: number): number**\
 // Get 4-byte unsigned data from buffer at index.\
-**buffer_get_u32(a: string; index: number): number**\
+**buffer_u32_get(a: string; index: number): number**\
 // Get 4-byte data from buffer at index.\
-**buffer_get_i32(a: string; index: number): number**\
+**buffer_i32_get(a: string; index: number): number**\
 // Get 8-byte unsigned data from buffer at index.\
-**buffer_get_u64(a: string; index: number): number**\
+**buffer_u6_get4(a: string; index: number): number**\
 // Get 8-byte data from buffer at index.\
-**buffer_get_i64(a: string; index: number): number**\
+**buffer_i64_get(a: string; index: number): number**\
 // Get double-type data from buffer at index.\
-**buffer_get_f64(a: string; index: number): number**\
+**buffer_f64_get(a: string; index: number): number**\
 // Returns pointer point to the first element of the buffer.\
 **ptr(s: string): number**
 
