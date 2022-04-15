@@ -88,6 +88,30 @@ c = add(5, 3)
 - _Currently function's variables are treated as global variables. This allows a much simpler virtual machine implementation in exchange for not able to perform recursions_
 - _Unlike C, you need to assign return values to_ `result`
 
+## Import external functions from dynamic libraries
+- _This feature is in experimental stage, there're still a lot of work needs to be done._
+```
+import 'test.dll' {
+  Add(i32, i32): i32
+  AddDouble(f64, f64): f64
+}
+import 'user32.dll' MessageBox(i32, buffer, buffer, i32): void 'MessageBoxA'
+
+MessageBox(0, '5 + 3 = ' + string(Add(5, 3)), 'Message Box', 0)    
+```
+List of supported data types:
+- i8: char
+- u8: unsigned char
+- i16: short
+- u16: unsigned short
+- i32: long
+- u32: unsigned long
+- i64: long long
+- u64: unsigned long long
+- f64: double
+- buffer: *char
+- void: This simply tell the app the function does not return any value.
+
 ## Constants
 **PI: number**\
 **true: number**\
