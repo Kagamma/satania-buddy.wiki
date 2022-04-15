@@ -191,11 +191,19 @@ c = add(5, 3)
 **dt_time_set(hour, minute, second, milisecond: number): number**
 
 ## File system
+// Create new directory.\
+**fs_directory_create(path: string)**\
+// Delete directory.\
+**fs_directory_delete(path: string)**\
+// Perform search for directories in certain paths. Returns array of paths.\
+**fs_directory_find_all(path: string; is_subdir: boolean)**\
+// Check if a directory is exists.\
+**fs_directory_exists(path: string): boolean**\
 // Read text from file.\
 **fs_file_read(filename: string): string**\
 // Write text to file. If the file is not exist then create a new file.\
 **fs_file_write(filename, text: string)**\
-// Perform search for files in certain path. Returns array of paths.\
+// Perform search for files in certain paths. Returns array of paths.\
 // List of attributes:\
 // - FA_DIRECTORY\
 // - FA_READONLY\
