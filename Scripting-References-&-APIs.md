@@ -152,10 +152,30 @@ List of supported data types:
 **max(n1, n2: number): number**\
 
 ## Buffers (raw byte strings)
+// Create a new buffer.\
+**buffer_create(size: number): string**\
 // Returns length of a buffer.\
 **buffer_length(a: string): number**\
-// Get buffer element at index.\
-**buffer_get(a: string; index: number): number**
+// Get 1-byte unsigned data from buffer at index.\
+**buffer_get_u8(a: string; index: number): number**\
+// Get 1-byte data from buffer at index.\
+**buffer_get_i8(a: string; index: number): number**\
+// Get 2-byte unsigned data from buffer at index.\
+**buffer_get_u16(a: string; index: number): number**\
+// Get 2-byte data from buffer at index.\
+**buffer_get_i16(a: string; index: number): number**\
+// Get 4-byte unsigned data from buffer at index.\
+**buffer_get_u32(a: string; index: number): number**\
+// Get 4-byte data from buffer at index.\
+**buffer_get_i32(a: string; index: number): number**\
+// Get 8-byte unsigned data from buffer at index.\
+**buffer_get_u64(a: string; index: number): number**\
+// Get 8-byte data from buffer at index.\
+**buffer_get_i64(a: string; index: number): number**\
+// Get double-type data from buffer at index.\
+**buffer_get_f64(a: string; index: number): number**\
+// Returns pointer point to the first element of the buffer.\
+**ptr(s: string): number**
 
 ## Strings (UTF-8)
 // Convert words to array of numbers.\
