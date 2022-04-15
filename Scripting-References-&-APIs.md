@@ -151,29 +151,47 @@ List of supported data types:
 **min(n1, n2: number): number**\
 **max(n1, n2: number): number**\
 
-## Buffers (raw byte strings)
+## Buffers
 // Create a new buffer.\
-**buffer_create(size: number): string**\
+**buffer_create(size: number): number**\
 // Returns length of a buffer.\
-**buffer_length(a: string): number**\
-// Get 1-byte unsigned data from buffer at index.\
-**buffer_u8_get(a: string; index: number): number**\
-// Get 1-byte data from buffer at index.\
-**buffer_i8_get(a: string; index: number): number**\
-// Get 2-byte unsigned data from buffer at index.\
-**buffer_u16_get(a: string; index: number): number**\
-// Get 2-byte data from buffer at index.\
-**buffer_i16_get(a: string; index: number): number**\
-// Get 4-byte unsigned data from buffer at index.\
-**buffer_u32_get(a: string; index: number): number**\
-// Get 4-byte data from buffer at index.\
-**buffer_i32_get(a: string; index: number): number**\
-// Get 8-byte unsigned data from buffer at index.\
-**buffer_u6_get4(a: string; index: number): number**\
-// Get 8-byte data from buffer at index.\
-**buffer_i64_get(a: string; index: number): number**\
-// Get double-type data from buffer at index.\
-**buffer_f64_get(a: string; index: number): number**\
+**buffer_length(buffer: string): number**\
+// Get 1-byte unsigned data from buffer.\
+**buffer_u8_get(buffer: number): number**\
+// Get 1-byte data from buffer.\
+**buffer_i8_get(buffer: number): number**\
+// Get 2-byte unsigned data from buffer.\
+**buffer_u16_get(buffer: number): number**\
+// Get 2-byte data from buffer.\
+**buffer_i16_get(buffer: number): number**\
+// Get 4-byte unsigned data from buffer.\
+**buffer_u32_get(buffer: number): number**\
+// Get 4-byte data from buffer.\
+**buffer_i32_get(buffer: number): number**\
+// Get 8-byte unsigned data from buffer.\
+**buffer_u6_get4(buffer: number): number**\
+// Get 8-byte data from buffer.\
+**buffer_i64_get(buffer: number): number**\
+// Get double-type data from buffer.\
+**buffer_f64_get(buffer: number): number**\
+// Write 1-byte unsigned data to buffer.\
+**buffer_u8_set(buffer: number; data: number): number**\
+// Write 1-byte data to buffer.\
+**buffer_i8_set(buffer: number; data: number): number**\
+// Write 2-byte unsigned data to buffer.\
+**buffer_u16_set(buffer: number; data: number): number**\
+// Write 2-byte data to buffer.\
+**buffer_i16_set(buffer: number; data: number): number**\
+// Write 4-byte unsigned data to buffer.\
+**buffer_u32_set(buffer: number; data: number): number**\
+// Write 4-byte data to buffer.\
+**buffer_i32_set(buffer: number; data: number): number**\
+// Write 8-byte unsigned data to buffer.\
+**buffer_u64_set(buffer: number; data: number): number**\
+// Write 8-byte data to buffer.\
+**buffer_i64_set(buffer: number; data: number): number**\
+// Write double-type data to buffer.\
+**buffer_f64_set(buffer: number; data: number): number**\
 // Returns pointer point to the first element of the buffer.\
 **ptr(s: string): number**
 
