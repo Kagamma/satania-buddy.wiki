@@ -92,10 +92,10 @@ c = add(5, 3)
 - _This feature is in experimental stage, there're still a lot of work needs to be done._
 ```
 import 'test.dll' {
-  Add(i32, i32): i32
-  AddDouble(f64, f64): f64
+  fn Add(i32, i32): i32
+  fn AddDouble(f64, f64): f64
 }
-import 'user32.dll' MessageBox(i32, buffer, buffer, i32): void 'MessageBoxA'
+import 'user32.dll' fn MessageBox(i32, buffer, buffer, i32): void 'MessageBoxA'
 
 MessageBox(0, '5 + 3 = ' + string(Add(5, 3)), 'Message Box', 0)    
 ```
