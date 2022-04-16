@@ -302,7 +302,7 @@ List of supported data types:
 **url_post(url: string; formdata: array): string**\
 // Upload a file to URL.\
 **url_upload(url: string; formdata: array; field, file: string): string**\
-// Check if url_get is finished.\
+// Check if url query (get, post, etc) is finished.\
 **url_is_success(url: string): boolean**\
 // Get HTML result from url_get.\
 **url_result_get(url: string): string**\
