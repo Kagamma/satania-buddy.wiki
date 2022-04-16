@@ -97,7 +97,7 @@ import 'test.dll' {
 }
 import 'user32.dll' fn MessageBox(i32, buffer, buffer, i32): void 'MessageBoxA' // Map MessageBoxA external function to MessageBox
 
-MessageBox(0, '5 + 3 = ' + string(Add(5, 3)), 'Message Box', 0) // Strings are automatically converted to zero-terminate strings   
+MessageBox(0, '5 + 3 = ' + string(Add(5, 3)), 'Message Box', 0) // Strings are automatically converted to null-terminated strings   
 ```
 List of supported data types:
 - i8: char
