@@ -89,7 +89,7 @@ c = add(5, 3)
 - _Unlike C, you need to assign return values to_ `result`
 
 ## Import external functions from dynamic libraries
-- _This feature is in experimental stage, there're still a lot of work needs to be done._\
+- _This feature is in experimental stage, there're still a lot of work needs to be done._
 - _Only Windows is fully supported at the moment. As for Linux, until I found a better way to deal with x86-64 System V user-space Function Calling convention, only u, i, buffer and void data types are supported._
 ```
 import 'test.dll' {
