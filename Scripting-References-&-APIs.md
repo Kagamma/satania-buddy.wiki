@@ -96,7 +96,7 @@ import 'test.dll' {
   fn Add(i32, i32): i32
   fn AddDouble(f64, f64): f64
 }
-import 'user32.dll' fn MessageBox(i32, buffer, buffer, i32): void 'MessageBoxA'
+import 'user32.dll' fn MessageBox(i32, buffer, buffer, i32): void 'MessageBoxA' // Map MessageBoxA external function to MessageBox
 
 MessageBox(0, '5 + 3 = ' + string(Add(5, 3)), 'Message Box', 0)    
 ```
