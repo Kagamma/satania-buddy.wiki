@@ -110,7 +110,7 @@ List of supported data types:
 - u64: unsigned long long
 - f64: double
 - buffer: *char
-- wbuffer: *wchar
+- wbuffer: *wchar (git only)
 - void: This simply tell the app the function does not return any value.
 
 ## Constants
