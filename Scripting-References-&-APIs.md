@@ -149,7 +149,7 @@ List of supported data types:
 **tan(n: number): number**\
 **cot(n: number): number**\
 **min(n1, n2: number): number**\
-**max(n1, n2: number): number**\
+**max(n1, n2: number): number**
 
 ## Buffers
 // Create a new buffer.\
