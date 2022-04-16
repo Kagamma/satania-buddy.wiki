@@ -89,7 +89,7 @@ c = add(5, 3)
 - _Unlike C, you need to assign return values to_ `result`
 
 ## Import external functions from dynamic libraries
-- _Only Windows is fully supported at the moment. As for Linux, until I found a better way to deal with x86-64 System V user-space Function Calling convention, you cannot mix uXxx, iXxx, buffer and void data types with floating-point data type._
+- _Only Windows is fully supported at the moment. As for Linux, until I found a better way to deal with x86-64 System V user-space Function Calling convention, you cannot mix uXxx, iXxx and buffer data types with floating-point data type._
 ```
 import 'test.dll' {
   fn Add(i32, i32): i32
