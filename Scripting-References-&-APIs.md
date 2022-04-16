@@ -196,7 +196,7 @@ List of supported data types:
 // Returns pointer point to the first element of the string.\
 **string_to_buffer(s: string): number**\
 // Copy buffer content to string.\
-**string_to_buffer(s: string): number**
+**buffer_to_string(s: string): number**
 
 ## Strings (UTF-8)
 // Convert words to array of numbers.\
