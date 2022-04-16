@@ -156,7 +156,7 @@ List of supported data types:
 // Create a new buffer.\
 **buffer_create(size: number): number**\
 // Returns length of a buffer.\
-**buffer_length(buffer: string): number**\
+**buffer_length(buffer: number): number**\
 // Get 1-byte unsigned data from buffer.\
 **buffer_u8_get(buffer: number): number**\
 // Get 1-byte data from buffer.\
