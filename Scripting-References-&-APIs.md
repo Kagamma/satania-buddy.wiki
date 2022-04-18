@@ -18,6 +18,7 @@ c = array(4) // Create an empty array with size of 4
 d = [2, 3, 4, 'a string', 'another string'] // Create an array with 5 items
 c[1] = 'another string' // The second element of c contains 'another string'
 b[0] = 'A' // Replace 'a' with 'A' in b string
+a += 2 * 5 // a = a + (2 * 5)
 ```
 
 **Statements**
