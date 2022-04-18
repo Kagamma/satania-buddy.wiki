@@ -71,6 +71,14 @@ for i = 4 downto 0 {
 }
 ```
 
+**For-in block**
+```
+for i in [1, 2, 5, 7, 9] {
+  if i = 5
+    break
+}
+```
+
 **Function declaration**
 ```
 fn foo {
