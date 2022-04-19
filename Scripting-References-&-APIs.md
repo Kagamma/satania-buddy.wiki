@@ -77,6 +77,10 @@ for i in [1, 2, 5, 7, 9] {
   if i = 5
     break
 }
+
+for i, index in [1, 2, 5, 7, 9] { // index contains current index of i
+  talk(index)
+}
 ```
 
 **Function declaration**
