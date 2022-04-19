@@ -161,8 +161,10 @@ List of supported data types:
 **cos(n: number): number**\
 **tan(n: number): number**\
 **cot(n: number): number**\
-**min(n1, n2: number): number**\
-**max(n1, n2: number): number**
+**range(x, y: number): array**\
+**range(x, y, step: number): array**\
+**min(...): number**\
+**max(...): number**
 
 ## Buffers
 // Create a new buffer.\
