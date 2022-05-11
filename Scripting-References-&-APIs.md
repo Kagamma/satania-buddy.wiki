@@ -342,6 +342,11 @@ List of supported data types:
 // Returns true if IMAP is configured in Settings.\
 **email_is_configured: boolean**
 
+## JSON
+// Accesss a value from JSON string.\
+// - json_get('{ a: 5, b: 2 }', 'a') will return 5\
+**json_get(json: string; path: string): any**
+
 ## Satania-specific functions
 // Tells Satania to talk.\
 **talk(message: string)**\
