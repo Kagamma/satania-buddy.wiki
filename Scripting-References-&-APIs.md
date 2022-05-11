@@ -393,6 +393,10 @@ List of supported data types:
 **flag_get(flag: string): string**\
 // Get a flag from configs.json.\
 **flag_set(flag: string; value: string)**\
+// Set a flag. Result stores in memory.\
+**get(flag: string): any**\
+// Get a flag from memory.\
+**set(flag: string; value: any)**\
 // Load an .evil scheme file in _data/scripts/current_character__. This will also stop the current script.\
 **scheme_load(scheme_name: string)**\
 // Returns Default Evil Script.\
