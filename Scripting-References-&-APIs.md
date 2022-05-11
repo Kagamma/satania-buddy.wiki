@@ -29,6 +29,7 @@ array_concat = [1, 2, 'pine'] + [5, 7]
 and = a & b
 or = a | b
 not = !a
+pow = a^b
 ```
 
 **If block**
