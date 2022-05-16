@@ -356,7 +356,7 @@ List of supported data types:
 // Show asking dialog.\
 **ask(message: string; options: array of string)**\
 // Returns result value from ask(), start with 0.\
-**answer(): number**\
+**answer: number**\
 // Run a process by name. Returns the same parameter pass to the function.\
 **process_run(process: string): string**\
 // Check if a process is running by Satania.\
