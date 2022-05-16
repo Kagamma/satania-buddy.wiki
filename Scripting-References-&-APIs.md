@@ -354,6 +354,7 @@ List of supported data types:
 // Show a notification at top-left of the screen.\
 **notify(message: string)**\
 // Show asking dialog.\
+// - ask('Are you sure?', ['Yes', 'No']) will show a dialog with 2 options\
 **ask(message: string; options: array of string)**\
 // Returns result value from ask(), start with 0.\
 **answer: number**\
