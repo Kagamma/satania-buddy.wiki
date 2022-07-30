@@ -169,7 +169,7 @@ Get OS name\
 
 ## Buffers
 **buffer_create(size: number): number**\
-Create a new buffer.\
+Create a new buffer. The result is a pointer point to the start of allocated memory.\
 **buffer_length(buffer: number): number**\
 Returns length of a buffer.\
 **buffer_u8_get(buffer: number): number**\
