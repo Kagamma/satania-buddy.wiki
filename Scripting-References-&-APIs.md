@@ -357,7 +357,7 @@ Tells Satania to talk. Supports a subset of HTML (bold, italic, colors, sizes). 
 **notify(message: string)**\
 Shows a notification at top-left of the screen.\
 **ask(message: string; width, height: number)**\
-Shows asking dialog. Supports HTML. _width_ and _height_ are optional variables allows to change dialog's size.\
+Shows asking dialog. Supports HTML. _width_ and _height_ are optional parameters allows to change dialog's size.\
 Satania will be blocked until one answer is provided so make sure to provide at least 1 way to answer the question. Look at examples below for ways to provide answers.\
 Example #1:
 ```
@@ -384,11 +384,11 @@ Returns result value from ask().\
 For example #1, the result is either "Yes" or "No", taken from _href_ attribute.\
 For example #2, the result is _thought=Your answer_.\
 **process_run(process: string): string**\
-Run a process by name. Returns the same parameter pass to the function.\
+Run a process by name. Returns the same parameter passed to the function.\
 **process_is_running(process: string): boolean**\
-Check if a process is running by Satania.\
+Check if a process is running by process_run().\
 **process_result_get(process: string): string**\
-Returns process's output pipeline.\
+Returns process's output pipeline. This function should be called after process_is_running() returns false.\
 **sprite_animation_stop_all**\
 Stop all animations.\
 **sprite_load(sprite: string)**\
