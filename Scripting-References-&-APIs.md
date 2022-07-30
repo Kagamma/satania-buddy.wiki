@@ -353,11 +353,11 @@ Access a value from JSON string.\
 
 ## Satania-specific functions
 **talk(message: string)**\
-Tells Satania to talk.\
+Tells Satania to talk. Supports HTML markdown. \
 **notify(message: string)**\
-Show a notification at top-left of the screen.\
-**ask(html: string; width, height: number)**\
-Show asking dialog. Support HTML markdown. _width_ and _height_ are optional variables allows to change dialog's size.\
+Shows a notification at top-left of the screen.\
+**ask(message: string; width, height: number)**\
+Shows asking dialog. Supports HTML markdown. _width_ and _height_ are optional variables allows to change dialog's size.\
 Satania will be blocked until one answer is provided so make sure to provide at least 1 way to answer the question. Look at examples below for ways to provide answers.\
 Example #1:
 ```
