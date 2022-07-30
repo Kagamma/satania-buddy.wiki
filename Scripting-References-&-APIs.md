@@ -74,12 +74,12 @@ for i = 4 downto 0 {
 
 **For-in block**
 ```
-for i in [1, 2, 5, 7, 9] {
-  if i = 5
+for value in [1, 2, 5, 7, 9] {
+  if value = 5
     break
 }
 
-for i, index in [1, 2, 5, 7, 9] { // index contains current index of i
+for value, index in [1, 2, 5, 7, 9] { // index contains current index of value
   talk(index)
 }
 ```
