@@ -436,7 +436,7 @@ Delta Time, in seconds.\
 **sound_play(sound_name: string)**\
 Play a sound in _sounds_ directory.\
 **chat_mode_set(chatmode: number)**\
-Set chat mode:\
+Set chat mode:
 - CHATMODE_CHAT
 - CHATMODE_SCRIPT: Tell Satania we will process chat messages in script.
 
