@@ -365,9 +365,9 @@ ask('
 <font color="red"><b>Are you sure?</b></font><br />
 <a link href="Yes">Yes</a><br />
 <a link href="No">No</a><br />
-')
+', 250, 80)
 ```
-![image](https://user-images.githubusercontent.com/7451778/181904002-a84c7870-0780-4a4a-a24e-0142d85f79b0.png)\
+![image](https://user-images.githubusercontent.com/7451778/181904981-09e09a03-e7e1-466c-a743-c8d163c2c62a.png)\
 Example #2:
 ```
 ask('
