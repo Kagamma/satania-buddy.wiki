@@ -420,10 +420,14 @@ Returns true if Fanservice is turned on.\
 Returns true if Silent is turned on.\
 **is_speech_to_text: boolean**\
 Returns true if Speech Recognition is turned on.\
-**flag_get(flag: string): string**\
+**flag_global_get(flag: string): string**\
 Set a flag. Result stores in configs.json.\
-**flag_set(flag: string; value: string)**\
+**flag_global_set(flag: string; value: string)**\
 Get a flag from configs.json.\
+**flag_local_get(flag: string): string**\
+Set a flag. Result stores in scripts/<character>/flags.ini.\
+**flag_local_set(flag: string; value: string)**\
+Get a flag from scripts/<character>/flags.ini.\
 **get(flag: string): any**\
 Set a flag. Result stores in memory.\
 **set(flag: string; value: any)**\
