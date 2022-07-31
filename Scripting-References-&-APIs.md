@@ -358,7 +358,7 @@ The script engine will be blocked until all the text is shown on screen.\
 **notify(message: string)**\
 Shows a notification at top-left of the screen.\
 **ask(message: string; width, height: number)**\
-Shows asking dialog. Supports HTML. _width_ and _height_ are optional parameters allows to change dialog's size.\
+Shows asking dialog. Supports HTML 4.01. _width_ and _height_ are optional parameters allows to change dialog's size.\
 Satania will be blocked until one answer is provided so make sure to provide at least 1 way to answer the question. Look at examples below for ways to provide answers.\
 Example #1:
 ```
