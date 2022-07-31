@@ -354,6 +354,7 @@ Access a value from JSON string.\
 ## Satania-specific functions
 **talk(message: string)**\
 Tells Satania to talk. Supports a subset of HTML (bold, italic, colors, sizes). \
+The script engine will be blocked until all the text is shown on screen.\
 **notify(message: string)**\
 Shows a notification at top-left of the screen.\
 **ask(message: string; width, height: number)**\
