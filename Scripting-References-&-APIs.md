@@ -212,7 +212,7 @@ Write double-type data to buffer.\
 Returns pointer point to the first element of the string.\
 **buffer_to_string(b: number): string**\
 Copy buffer content to string.\
-**wbuffer_to_string(b: number): string**
+**wbuffer_to_string(b: number): string**\
 Copy wbuffer content to string.
 
 ## Strings (UTF-8)
@@ -245,7 +245,7 @@ Returns lowercase string.\
 **string_format(s: string; subs: array): string**\
 Replace a string with contents from array\
 Example: string_format('{0} is {1} gold', ['Key', 500]) => Key is 500 gold\
-**string_find_regex(s, regex: string): array**
+**string_find_regex(s, regex: string): array**\
 Returns array of matched string + matched location.
 
 ## Datetime
@@ -271,7 +271,7 @@ Increase dt by number of months.\
 Increase dt by number of years.\
 **dt_date_set(year, month, day: number): number**\
 Encode date from year, month and day.\
-**dt_time_set(hour, minute, second, milisecond: number): number**
+**dt_time_set(hour, minute, second, milisecond: number): number**\
 Encode time from hour, minute, second and milisecond.
 
 ## File system
@@ -307,7 +307,7 @@ Delete a file.
 ## Clipboard
 **clipboard_get: string**\
 Get text from clipboard.\
-**clipboard_to_file(filename: string)**
+**clipboard_to_file(filename: string)**\
 Save content (image, text) from clipboard to a file.
 
 ## HTTP requests
@@ -327,7 +327,7 @@ Upload a file to URL.\
 Check if url query (get, post, etc) is finished.\
 **url_result_get(url: string): string**\
 Get HTML result from url_get.\
-**url_query(data, xpath: string): array**
+**url_query(data, xpath: string): array**\
 Extract data from HTML string.
 
 ## Email
@@ -343,7 +343,7 @@ Get email's subject.\
 Returns true if Satania is loading emails.\
 **email_is_success: boolean**\
 Returns true if Satania is succeeded in loading emails.\
-**email_is_configured: boolean**
+**email_is_configured: boolean**\
 Returns true if IMAP is configured in Settings.
 
 ## JSON
