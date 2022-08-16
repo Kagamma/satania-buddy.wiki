@@ -347,8 +347,8 @@ Returns true if Satania is succeeded in loading emails.\
 Returns true if IMAP is configured in Settings.
 
 ## JSON
-**json_get(json: string; path: string): any**
-Access a value from JSON string.\
+**json_get(json: string; path: string): any**\
+Access a value from JSON string.
 - json_get('{ a: 5, b: 2 }', 'a') will return 5
 
 ## Satania-specific functions
