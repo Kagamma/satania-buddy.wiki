@@ -6,3 +6,4 @@ Requires: git version of FPC and Lazarus, plus all of it's dependencies.
 - Make sure `fpc` and `lazbuild` can be found on $PATH.
 - Execute `install-submodules.sh` and `install-packages.sh`.
 - Build the app, either via Lazarus, or `make build`, `make build-linux64`.
+- In order to run the app, make sure to grab dynamic libraries come with latest releases on https://itch.io page. 
