@@ -445,6 +445,6 @@ Set chat mode:
 - CHATMODE_CHAT
 - CHATMODE_SCRIPT: Tell Satania we will process chat messages in script.
 
-**chat_result_get: string**
+**chat_result_get: string**\
 This function only useful when chat mode = CHATMODE_SCRIPT. Get chat message input by users, from Speech Recognition or from Chat dialog.\
 The chat state will be cleared once this function is called, so make sure to save the results somewhere.
