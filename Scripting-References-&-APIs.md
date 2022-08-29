@@ -152,8 +152,9 @@ Delete array elements.\
 **length(a: array/string)**\
 Returns length of string or array.\
 **random(n: number): number**\
-Returns a random number range from 0-1\
+Returns a random number range from 0 - (n-1)\
 **rnd: number**\
+Returns a random number range from 0 - 1\
 **os: string**\
 Get OS name\
 **sign(n: number): number**\
