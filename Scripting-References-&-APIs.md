@@ -253,17 +253,17 @@ Returns array of matched string + matched location.
 **ticks: number**\
 Returns system's ticks, in miliseconds.\
 **dt_now: number**\
-Return current time.\
+Return current time in datetime format.\
 **dt_year_get(dt: number): number**\
-Return year.\
+Return year in number.\
 **dt_month_get(dt): number**\
-Return month.\
+Return month number.\
 **dt_day_get(dt): number**\
-Return day.\
+Return day number.\
 **dt_hour_get(dt): number**\
-Return hour.\
+Return hour number.\
 **dt_minute_get(dt): number**\
-Return minute.\
+Return minute number.\
 **dt_day_add(dt, days: number): number**\
 Increase dt by number of days.\
 **dt_month_add(dt, months: number): number**\
