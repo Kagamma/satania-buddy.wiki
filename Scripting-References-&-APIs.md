@@ -281,7 +281,7 @@ Create new directory.\
 **fs_directory_delete(path: string)**\
 Delete directory.\
 **fs_directory_find_all(path: string; is_subdir: boolean)**\
-Perform search for directories in certain paths. Returns array of paths
+Perform search for directories in certain paths. Returns array of paths.\
 **fs_directory_exists(path: string): boolean**\.\
 Check if a directory is exists.\
 **fs_file_read(filename: string): string**\
