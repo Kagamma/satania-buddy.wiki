@@ -370,7 +370,7 @@ Convert a map to JSON string.
 Please note workers run on the same thread as main script. Make sure to use yield to avoid infinite loop.
 ```
 **worker_create(worker_name: string; evil_script: string; interval: number): string**\
-Create a new worker.
+Create a new worker. Worker will be automatically freed once its done executing.
 - worker_name: Name of worker.
 - evil_script: The script that will be executed by worker.
 - interval: Optional. Measure in seconds. This tells how frequent this worker run. By default this value is 0.
