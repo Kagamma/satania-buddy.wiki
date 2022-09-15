@@ -144,11 +144,11 @@ Convert s to number.\
 Wait in seconds. This won't block the main process.\
 **yield**\
 Quit the script and returns to main process. When the process execute the script in next frame, it will continue at where yield's called.\
-**map(size: number): map**\
-Create a new map.\
+**map_create(): map**\
+Create a new map. This function is comparable to [] syntax.\
 **map_create_array(elements: any): map**\
-Create a new map with elements. This function is comparable to [] syntax.\
-**map_delete(a: map; index, count: number): map**\
+Create a new map with elements. This function is comparable to [elements] syntax.\
+**map_delete(a: map; key: number): map**\
 Delete map elements.\
 **length(a: map/string)**\
 Returns length of string or map.\
