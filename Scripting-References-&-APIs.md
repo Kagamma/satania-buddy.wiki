@@ -80,8 +80,8 @@ for value in [1, 2, 5, 7, 9] {
     break
 }
 
-for value, index in [1, 2, 5, 7, 9] { // index contains current index of value
-  talk(index)
+for value, key in [1, 2, 5, 7, 9] {
+  talk(key + ": " + string(index))
 }
 ```
 
