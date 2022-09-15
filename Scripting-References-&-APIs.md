@@ -157,6 +157,8 @@ Create a new map. This function is comparable to [] syntax.\
 Create a new map with elements. This function is comparable to [elements] syntax.\
 **map_delete(a: map; key: number): map**\
 Delete map elements.\
+**map_keys_get(a: map): map**\
+Returns map contains all keys from map a.\
 **length(a: map/string)**\
 Returns length of string or map.\
 **random(n: number): number**\
