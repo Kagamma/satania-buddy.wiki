@@ -22,6 +22,9 @@ d[1] = 'another string' // The second element of map/array d is replaced with 'a
 b[0] = 'A' // Replace 'a' with 'A' in string b
 a += 2 * 5 // a = a + (2 * 5)
 ```
+```
+Strings are copy-of-write, while maps are passed by reference.
+```
 
 **Statements**
 ```
