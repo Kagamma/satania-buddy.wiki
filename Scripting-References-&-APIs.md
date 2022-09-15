@@ -26,7 +26,7 @@ a += 2 * 5 // a = a + (2 * 5)
 ```
 expressions = a + b * c / d + (5 - 2)
 string_concat = 'a string ' + "another string"
-map_concat = [1, 2, 'pine'] + [5, 7] // Concat maps. This does not work with maps that are not valid map. 
+map_concat = [1, 2, 'pine'] + [5, 7] // Concat maps. This does not work correctly with maps that are not valid array. 
 and = a & b
 or = a | b
 not = !a
