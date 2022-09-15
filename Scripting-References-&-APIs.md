@@ -365,7 +365,7 @@ Please note workers run on the same thread as main script. Make sure to use yiel
 ```
 **worker_create(worker_name: string; evil_script: string; interval: number): string**\
 Create a new worker.
-- worker_name: Name of worker. This can be used for example check to see if worker is exists.
+- worker_name: Name of worker.
 - evil_script: The script that will be executed by worker.
 - interval: Optional. Measure in seconds. This tells how frequent this worker run. By default this value is 0.
 - Return: Worker name.
