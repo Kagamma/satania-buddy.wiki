@@ -7,7 +7,7 @@ talk('Hello, World!')
 #include 'data/scripts/common.evil'
 
 ## Variable types
-string, number/boolean, map
+string, number/boolean, map, null
 
 ## Basic syntax
 **Variable declarations / assignments:**
