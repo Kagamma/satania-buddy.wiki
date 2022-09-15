@@ -379,7 +379,7 @@ Check if a worker exists.
 
 ## Memory management
 **mem_used: number**\
-Returns memory used by script engine in bytes.\
+Returns memory usage by script engine in bytes.\
 **mem_gc**\
 Trigger garbage collection.
 
