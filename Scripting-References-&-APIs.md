@@ -402,7 +402,7 @@ What do you think about me?<br />
 **answer: any**\
 Returns result value from ask().\
 For example #1, the result is a string, either _Yes_ or _No_, taken from _href_ attribute.\
-For example #2, the result is an map, which is _answer["thought"]="Your answer"_.\
+For example #2, the result is a map, which is _answer["thought"]="Your answer"_.\
 **process_run(process: string): string**\
 Run a process by name. Returns the same parameter passed to the function.\
 **process_is_running(process: string): boolean**\
