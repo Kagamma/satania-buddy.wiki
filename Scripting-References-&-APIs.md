@@ -377,6 +377,12 @@ Create a new worker.
 **worker_exists(worker_name: string): boolean**\
 Check if a worker exists.
 
+## Memory management
+**mem_used: number**\
+Returns memory used by script engine in bytes.\
+**mem_gc**\
+Trigger garbage collection.
+
 ## Satania-specific functions
 **talk(message: string)**\
 Tells Satania to talk. Supports a subset of HTML (bold, italic, colors, sizes). \
