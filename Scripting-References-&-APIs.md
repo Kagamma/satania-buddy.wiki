@@ -355,7 +355,7 @@ Parse a JSON string to map.
 
 ## Workers
 ```
-Please note workers run on the same thread as main script. Make sure to use _yield_ to avoid infinite loop.
+Please note workers run on the same thread as main script. Make sure to use yield to avoid infinite loop.
 ```
 **worker_create(worker_name: string; evil_script: string; interval: number): string**\
 Create a new worker.
