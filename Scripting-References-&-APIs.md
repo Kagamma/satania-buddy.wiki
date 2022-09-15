@@ -7,17 +7,18 @@ talk('Hello, World!')
 #include 'data/scripts/common.evil'
 
 ## Variable types
-string, number/boolean, array
+string, number/boolean, map
 
 ## Basic syntax
 **Variable declarations / assignments:**
 ```
 a = 5 // Assign 5 to a
 b = 'a string' // Assign a string to b
-c = array(4) // Create an empty array with size of 4
-d = [2, 3, 4, 'a string', 'another string'] // Create an array with 5 items
-c[1] = 'another string' // The second element of c contains 'another string'
-b[0] = 'A' // Replace 'a' with 'A' in b string
+c = [] // Create an empty map
+c['item'] = 'apple' // Assign 'apple' to map _c_
+d = [2, 3, 4, 'a string', 'another string'] // Create a map which acts as map, with 5 items
+d[1] = 'another string' // The second element of map _c_ contains 'another string'
+b[0] = 'A' // Replace 'a' with 'A' in string _b_
 a += 2 * 5 // a = a + (2 * 5)
 ```
 
@@ -25,7 +26,7 @@ a += 2 * 5 // a = a + (2 * 5)
 ```
 expressions = a + b * c / d + (5 - 2)
 string_concat = 'a string ' + "another string"
-array_concat = [1, 2, 'pine'] + [5, 7]
+map_concat = [1, 2, 'pine'] + [5, 7] // Concat maps. This does not work with maps that are not valid map. 
 and = a & b
 or = a | b
 not = !a
@@ -143,14 +144,14 @@ Convert s to number.\
 Wait in seconds. This won't block the main process.\
 **yield**\
 Quit the script and returns to main process. When the process execute the script in next frame, it will continue at where yield's called.\
-**array(size: number): array**\
-Create a new array.\
-**array_create(elements: any): array**\
-Create a new array with elements. This function is comparable to [] syntax.\
-**array_delete(a: array; index, count: number): array**\
-Delete array elements.\
-**length(a: array/string)**\
-Returns length of string or array.\
+**map(size: number): map**\
+Create a new map.\
+**map_create_array(elements: any): map**\
+Create a new map with elements. This function is comparable to [] syntax.\
+**map_delete(a: map; index, count: number): map**\
+Delete map elements.\
+**length(a: map/string)**\
+Returns length of string or map.\
 **random(n: number): number**\
 Returns a random number range from 0 - (n-1)\
 **rnd: number**\
@@ -163,8 +164,8 @@ Get OS name\
 **cos(n: number): number**\
 **tan(n: number): number**\
 **cot(n: number): number**\
-**range(x, y: number): array**\
-**range(x, y, step: number): array**\
+**range(x, y: number): map**\
+**range(x, y, step: number): map**\
 **min(...): number**\
 **max(...): number**
 
@@ -217,21 +218,21 @@ Copy buffer content to string.\
 Copy wbuffer content to string.
 
 ## Strings (UTF-8)
-**numbers(s: string): array**\
-Convert words to array of numbers.
+**numbers(s: string): map**\
+Convert words to map of numbers.
 - Input: two thousands five hundreds kg of stones arrived at ten o'clock
 - Output: [2500, 10]
 
-**months_to_numbers(s: string): array**\
-Convert words to array of numbers represent month.
+**months_to_numbers(s: string): map**\
+Convert words to map of numbers represent month.
 - Input: february and november
 - Output: [2, 11]
 
 **string_insert(source, substring: string; index: number): string**\
 Insert a string at index.\
-**string_grep(s: string; subs: array of strings): string**\
+**string_grep(s: string; subs: map of strings): string**\
 grep a string\
-**string_split(s, delimiter: string): array**\
+**string_split(s, delimiter: string): map**\
 Split a string into multiple parts.\
 **string_find(s, sub: string): number**\
 Find location of substring in a string.\
@@ -243,11 +244,11 @@ Replace all old with new.\
 Returns uppercase string.\
 **string_lowercase(s: string): string**\
 Returns lowercase string.\
-**string_format(s: string; subs: array): string**\
-Replace a string with contents from array\
+**string_format(s: string; subs: map): string**\
+Replace a string with contents from map\
 Example: string_format('{0} is {1} gold', ['Key', 500]) => Key is 500 gold\
-**string_find_regex(s, regex: string): array**\
-Returns array of matched string + matched location.
+**string_find_regex(s, regex: string): map**\
+Returns map of matched string + matched location.
 
 ## Datetime
 **ticks: number**\
@@ -281,15 +282,15 @@ Create new directory.\
 **fs_directory_delete(path: string)**\
 Delete directory.\
 **fs_directory_find_all(path: string; is_subdir: boolean)**\
-Perform search for directories in certain paths. Returns array of paths.\
+Perform search for directories in certain paths. Returns map of paths.\
 **fs_directory_exists(path: string): boolean**\.\
 Check if a directory is exists.\
 **fs_file_read(filename: string): string**\
 Read text from file.\
 **fs_file_write(filename, text: string)**\
 Write text to file. If the file is not exist then create a new file.\
-**fs_file_find_all(path, mask: string; is_subdir: boolean; attribute: number): array**\
-Perform search for files in certain paths. Returns array of paths.\
+**fs_file_find_all(path, mask: string; is_subdir: boolean; attribute: number): map**\
+Perform search for files in certain paths. Returns map of paths.\
 List of attributes:
 - FA_DIRECTORY
 - FA_READONLY
@@ -320,15 +321,15 @@ Decode URL element.\
 Open an URL using default web browser.\
 **url_get(url: string): string**\
 Retrieve HTML from URL.\
-**url_post(url: string; formdata: array): string**\
+**url_post(url: string; formdata: map): string**\
 Make a POST request to URL.\
-**url_upload(url: string; formdata: array; field, file: string): string**\
+**url_upload(url: string; formdata: map; field, file: string): string**\
 Upload a file to URL.\
 **url_is_success(url: string): boolean**\
 Check if url query (get, post, etc) is finished.\
 **url_result_get(url: string): string**\
 Get HTML result from url_get.\
-**url_query(data, xpath: string): array**\
+**url_query(data, xpath: string): map**\
 Extract data from HTML string.
 
 ## Email
@@ -348,9 +349,23 @@ Returns true if Satania is succeeded in loading emails.\
 Returns true if IMAP is configured in Settings.
 
 ## JSON
-**json_get(json: string; path: string): any**\
-Access a value from JSON string.
-- json_get('{ a: 5, b: 2 }', 'a') will return 5
+**json_parse(json: string): map**\
+Parse a JSON string to map.
+- json_parse('{ "a": 5, "b": 2, "c": { "d": "a text"} }') will return a map with corresponding key/value pairs
+
+## Workers
+```
+Please note workers run on the same thread as main script. Make sure to use _yield_ to avoid infinite loop.
+```
+**worker_create(worker_name: string; evil_script: string; interval: number): string**\
+Create a new worker.
+- worker_name: Name of worker. This can be used for example check to see if worker is exists.
+- evil_script: The script that will be executed by worker.
+- interval: Optional. Measure in seconds. This tells how frequent this worker run. By default this value is 0.
+- Return: Worker name.
+
+**worker_exists(worker_name: string): boolean**\
+Check if a worker exists.
 
 ## Satania-specific functions
 **talk(message: string)**\
@@ -384,7 +399,7 @@ What do you think about me?<br />
 **answer: any**\
 Returns result value from ask().\
 For example #1, the result is a string, either _Yes_ or _No_, taken from _href_ attribute.\
-For example #2, the result is an array of strings, which is _["thought=Your answer"]_.\
+For example #2, the result is an map, which is _answer["thought"]="Your answer"_.\
 **process_run(process: string): string**\
 Run a process by name. Returns the same parameter passed to the function.\
 **process_is_running(process: string): boolean**\
@@ -404,7 +419,7 @@ For skeletal animations, the animations are not override each other so you can p
 Returns true if animation is playing.\
 **sprite_animation_stop(animation_name: string)**\
 Stop an animation.\
-**sprite_animation_talk_set(loop, finish: string; random_script_files: array of strings)**\
+**sprite_animation_talk_set(loop, finish: string; random_script_files: map of strings)**\
 Set default talking animations.\
 _random_script_files is optional, which indicates which script to run when start talking_\
 **sprite_scale_set(scale: number)**\
