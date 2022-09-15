@@ -354,7 +354,7 @@ Returns true if IMAP is configured in Settings.
 ## JSON
 **json_parse(json: string): map**\
 Parse a JSON string to map.
-- json_parse('{ "a": 5, "b": 2, "c": { "d": "a text"} }') will return a map with corresponding key/value pairs
+- json_parse('{ "a": 5, "b": 2, "c": { "d": "a text"} }') will return a map with key/value pairs
 
 ## Workers
 ```
