@@ -16,7 +16,7 @@ a = 5 // Assign 5 to a
 b = 'a string' // Assign a string to b
 c = [] // Create an empty map
 c['item'] = 'apple' // Assign 'apple' to map _c_
-d = [2, 3, 4, 'a string', 'another string'] // Create a map which acts as map, with 5 items
+d = [2, 3, 4, 'a string', 'another string'] // Create a map which acts as array, with 5 items
 d[1] = 'another string' // The second element of map _c_ contains 'another string'
 b[0] = 'A' // Replace 'a' with 'A' in string _b_
 a += 2 * 5 // a = a + (2 * 5)
