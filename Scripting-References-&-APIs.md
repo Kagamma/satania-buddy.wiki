@@ -167,6 +167,8 @@ Create a new map with elements. This function is comparable to [elements] syntax
 Delete map elements.\
 **map_keys_get(a: map): map**\
 Returns map contains all keys from map a.\
+**map_is_valid_array(a: map): boolean**\
+Check if map is valid array.\
 **length(a: map/string)**\
 Returns length of string or map.\
 **random(n: number): number**\
