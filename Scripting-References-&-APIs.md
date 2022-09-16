@@ -413,7 +413,9 @@ Create a new worker. Worker will be automatically freed once its done executing.
 - Return: Worker name.
 
 **worker_exists(worker_name: string): boolean**\
-Check if a worker exists.
+Check if a worker exists.\
+**worker_delete(worker_name: string)**\
+Delete a worker by name.
 
 ## Memory management
 **mem_used: number**\
