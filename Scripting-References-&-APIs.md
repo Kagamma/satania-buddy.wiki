@@ -7,7 +7,10 @@ talk('Hello, World!')
 #include 'data/scripts/common.evil'
 
 ## Variable types
+```
 string, number/boolean, map, null
+```
+Maps are the only data structure available in evil script that helps us create different types like arrays and dictionaries. Maps can be indexed with both numbers and strings. Maps have no fixed size and can grow based on our need.
 
 ## Basic syntax
 **Variable declarations / assignments:**
