@@ -22,8 +22,9 @@ a += 2 * 5 // a = a + (2 * 5)
 b = 'a string' // Assign a string to 'b'
 b[0] = 'A' // Replace char "a" with "A" in string 'b'
 c = [] // Create an empty map and store its reference in 'c'
-c['item'] = 'apple' // New entry, with key="item" and value="apple"
-c.item = 'apple' // Same as above, but use dot notation instead of square bracket notation
+c = [ name: 'Satania', race: 'Demon' ] // Create a map with 2 entries and store its reference in 'c'
+c['item'] = 'orange' // New entry, with key="item" and value="orange"
+c.item = 'orange' // Same as above, but use dot notation instead of square bracket notation
 d = [2, 3, 4, 'a string', 'another string'] // Create a map as a valid array, with 5 items
 d[1] = 'another string' // The second element of array 'd' is replaced with 'another string'
 d[100] = 5 // 'd' is no longer a valid array
@@ -167,8 +168,6 @@ Wait in seconds. This won't block the main process.\
 Quit the script and returns to main process. When the process execute the script in next frame, it will continue at where yield's called.\
 **map_create(): map**\
 Create a new map. This function is comparable to [] syntax.\
-**map_create_array(elements: any): map**\
-Create a new map with elements. This function is comparable to [elements] syntax.\
 **map_delete(a: map; key: number): map**\
 Delete map elements.\
 **map_keys_get(a: map): map**\
