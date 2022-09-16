@@ -274,7 +274,7 @@ Convert words to map of numbers represent month.
 - Output: [2, 11]
 
 **string_concat(s, s1, s2: string)**\
-Concat s1 and s2 and save result to s, without creating a new copy of s. Use this instead of `s = s1 + s2` if memory is concerned.\
+Concatenate s1 and s2 and save result to s, without creating a new copy of s. Use this instead of `s = s1 + s2` if you try to concatenate a lot of strings.\
 **string_insert(source, substring: string; index: number): string**\
 Insert a string at index.\
 **string_grep(s: string; subs: map of strings): string**\
