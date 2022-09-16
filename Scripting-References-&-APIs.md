@@ -12,7 +12,7 @@ string, number/boolean, map, null
 ```
 Maps are the only data structure available in evil script that helps us create different types like arrays and dictionaries. Maps can be indexed with both numbers and strings. Maps have no fixed size and can grow based on our need.
 
-For those who familiar with Lua. Maps is basically the same as Lua's tables. 
+For those who familiar with Lua, maps are basically the same as Lua's tables. 
 
 ## Basic syntax
 **Variable declarations / assignments:**
