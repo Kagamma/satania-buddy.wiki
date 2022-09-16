@@ -47,7 +47,7 @@ d = [2, 3, 4, 'a string', 'another string']
 d[1] = 'another string' 
 // The second element of array 'd' is replaced with 'another string'
 
-d[100] = 5 
+d['a'] = 5 
 // 'd' is no longer a valid array
 ```
 ```
