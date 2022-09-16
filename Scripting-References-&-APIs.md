@@ -398,6 +398,8 @@ Check if a worker exists.
 ## Memory management
 **mem_used: number**\
 Returns memory usage by script engine in bytes.\
+**mem_object_count: number**\
+Returns number of objects allocated by script engine.\
 **mem_gc**\
 Trigger garbage collection.
 
