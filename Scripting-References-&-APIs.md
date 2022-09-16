@@ -57,8 +57,8 @@ Strings are copy-of-write, while maps are passed by reference.
 **Statements**
 ```
 expressions = a + b * c / d + (5 - 2)
-string_concat = 'a string ' + "another string"
-map_concat = [1, 2, 'pine'] + [5, 7] // Concat maps. This only work correctly if maps are valid array. 
+s_concat = 'a string ' + "another string"
+m_concat = [1, 2, 'pine'] + [5, 7] // Concat maps. This only work correctly if maps are valid array. 
 and = a & b
 or = a | b
 not = !a
