@@ -134,6 +134,14 @@ List of supported data types:
 - wbuffer: *wchar
 - void: This simply tell the app the function does not return any value.
 
+**Comment**
+```
+// A comment
+/*
+  A multi-line comment
+*/
+```
+
 ## Constants
 **PI: number**\
 **true: number**\
