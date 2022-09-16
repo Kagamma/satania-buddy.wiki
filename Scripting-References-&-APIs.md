@@ -23,7 +23,7 @@ b = 'a string' // Assign a string to 'b'
 b[0] = 'A' // Replace char "a" with "A" in string 'b'
 c = [] // Create an empty map and store its reference in 'c'
 c['item'] = 'apple' // New entry, with key="item" and value="apple"
-c.item = 'apple' // Same as above, but use dot instead of square bracket
+c.item = 'apple' // Same as above, but use dot notation instead of square bracket notation
 d = [2, 3, 4, 'a string', 'another string'] // Create a map as a valid array, with 5 items
 d[1] = 'another string' // The second element of array 'd' is replaced with 'another string'
 d[100] = 5 // 'd' is no longer a valid array
