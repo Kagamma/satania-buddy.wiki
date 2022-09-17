@@ -31,6 +31,11 @@ b[0] = 'A'
 
 c = [] 
 // Create an empty map and store its reference in 'c'
+// By default the map is considered as a valid array. It will lose it's array status once we start adding
+// entries that doesn't make sense for array.
+
+// A nice trick to create array with size is to set the last index, for example: c[99] = 0
+// This will increase array size to 100
 
 c = [ name: 'Satania', race: 'Demon' ] 
 // Create a map with 2 entries and store its reference in 'c'
@@ -57,11 +62,17 @@ Strings are copy-of-write, while maps are passed by reference.
 **Statements**
 ```
 expressions = a + b * c / d + (5 - 2)
+
 s_concat = 'a string ' + "another string"
-m_concat = [1, 2, 'pine'] + [5, 7] // Concat maps. This only work correctly if maps are valid array. 
+
+m_concat = [1, 2, 'pine'] + [5, 7]
+// Concat maps. This only work correctly if maps are valid array. 
 and = a & b
+
 or = a | b
+
 not = !a
+
 pow = a^b
 ```
 
