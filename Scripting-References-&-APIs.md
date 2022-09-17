@@ -31,8 +31,8 @@ b[0] = 'A'
 
 c = [] 
 // Create an empty map and store its reference in 'c'
-// By default a newly created empty map is considered as a valid array. It will lose it's array status once we start adding
-// entries that doesn't make sense to the map.
+// By default a newly created empty map is considered as a valid array. It will lose it's array status
+// once we start adding entries that doesn't make sense to the map.
 // Evil script optimizes maps with valid array status, by storing values in an actual array underneath
 // for quick access.
 // A nice trick to create array with size is to set the last index, for example: c[99] = null
