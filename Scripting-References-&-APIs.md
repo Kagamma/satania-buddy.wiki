@@ -33,7 +33,8 @@ c = []
 // Create an empty map and store its reference in 'c'
 // By default the map is considered as a valid array. It will lose it's array status once we start adding
 // entries that doesn't make sense for array.
-// Evil script optimizes maps with valid array status, by storing values in an actual array underneath for quick access.
+// Evil script optimizes maps with valid array status, by storing values in an actual array underneath
+// for quick access.
 // A nice trick to create array with size is to set the last index, for example: c[99] = null
 // This will increase array size to 100
 
@@ -228,7 +229,8 @@ Get OS name\
 
 ## Buffers
 ```
-NOTE: After evil script switches it's memory model from reference counting to garbage collection, buffer_Xxx functions currently not working correctly.
+NOTE: After evil script switches it's memory model from reference counting to garbage collection,
+buffer_create function currently not working correctly.
 ```
 **buffer_create(size: number): number**\
 Create a new buffer. The result is a pointer point to the start of allocated memory.\
