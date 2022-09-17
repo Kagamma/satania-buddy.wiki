@@ -33,7 +33,6 @@ c = []
 // Create an empty map and store its reference in 'c'
 // By default the map is considered as a valid array. It will lose it's array status once we start adding
 // entries that doesn't make sense for array.
-
 // A nice trick to create array with size is to set the last index, for example: c[99] = 0
 // This will increase array size to 100
 
