@@ -215,6 +215,9 @@ Get OS name\
 **max(...): number**
 
 ## Buffers
+```
+NOTE: After evil script switches it's memory model from reference counting to garbage collection, buffer_Xxx functions currently not working correctly.
+```
 **buffer_create(size: number): number**\
 Create a new buffer. The result is a pointer point to the start of allocated memory.\
 **buffer_length(buffer: number): number**\
