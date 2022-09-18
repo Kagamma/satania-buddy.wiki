@@ -165,6 +165,14 @@ c = add(5, 3)
 - _Currently function's variables are treated as global variables. This allows a much simpler virtual machine implementation in exchange for not able to perform recursions_
 - _Unlike C, you need to assign return values to_ `result`
 
+**Comment**
+```
+// A comment
+/*
+  A multi-line comment
+*/
+```
+
 ## Import external functions from dynamic libraries
 ```
 import 'test.dll' {
@@ -188,14 +196,6 @@ List of supported data types:
 - buffer: *char
 - wbuffer: *wchar
 - void: This simply tell the app the function does not return any value.
-
-**Comment**
-```
-// A comment
-/*
-  A multi-line comment
-*/
-```
 
 ## Constants
 **PI: number**\
