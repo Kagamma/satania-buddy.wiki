@@ -67,7 +67,7 @@ expressions = a + b * c / d + (5 - 2)
 s_concat = 'a string ' + "another string"
 
 m_concat = [1, 2, 'pine'] + [5, 7]
-// Concat maps. This only work correctly if maps are valid array.
+// Concat arrays. This only work correctly if maps are valid array.
  
 and = a & b
 
