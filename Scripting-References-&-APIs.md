@@ -168,7 +168,9 @@ c = add(5, 3)
 ```
 // A comment
 /*
-  A multi-line comment
+  A
+  multi-line
+  comment
 */
 ```
 
