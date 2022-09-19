@@ -43,7 +43,7 @@ a += 2 * 5
 // a = a + (2 * 5)
 
 a = 'a string' 
-// 'a' is now stored a string instead
+// 'a' is now a string
 
 a[2] = 'S' 
 // Replace char "s" with "S" in string 'a'
