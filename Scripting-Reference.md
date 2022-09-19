@@ -168,6 +168,7 @@ foo
 c = add(5, 3)
 ```
 - _Unlike C, you need to assign return values to_ `result`
+- _You cannot declare a function inside another function_
 
 **Comment**
 ```
