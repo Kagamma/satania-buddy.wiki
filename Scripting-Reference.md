@@ -1,3 +1,6 @@
+## What is this?
+Evil script is a simple and lightweight scripting language, designed specially for satania-buddy. It's syntax is influenced by C, Pascal and Lua.
+
 ## Hello World
 ```
 talk('Hello, World!')
