@@ -21,7 +21,7 @@ For those who familiar with Lua, maps are basically the same as Lua's tables.
 **Operators**
 ```
 Operator                       Precedence
-=============================  ==========
+============================== ==========
  !, sign "-"                    5
  *, /                           4
  +, -                           3
