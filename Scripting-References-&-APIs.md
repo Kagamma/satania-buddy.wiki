@@ -162,7 +162,6 @@ fn add(a, b) {
 foo
 c = add(5, 3)
 ```
-- _Currently function's variables are treated as global variables. This allows a much simpler virtual machine implementation in exchange for not able to perform recursions_
 - _Unlike C, you need to assign return values to_ `result`
 
 **Comment**
@@ -181,7 +180,7 @@ import 'test.dll' {
 }
 import 'user32.dll' fn MessageBox(i32, buffer, buffer, i32): void 'MessageBoxA' // Map MessageBoxA external function to MessageBox
 
-MessageBox(0, '5 + 3 = ' + string(Add(5, 3)), 'Message Box', 0) // Strings are automatically converted to null-terminated strings   
+MessageBox(0, 'Hello, World!', 'Message Box', 0) // Strings are automatically converted to null-terminated strings   
 ```
 List of supported data types:
 - i8: char
