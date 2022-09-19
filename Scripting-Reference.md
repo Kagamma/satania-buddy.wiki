@@ -17,6 +17,8 @@ talk('Hello, World!')
 ```
 string, number/boolean, map, null
 ```
+Evil script is a dynamic language. This means that a variable can point to any type at runtime.
+
 Maps are the only data structure available in evil script that helps us create different types like arrays and dictionaries. Maps can be indexed with both numbers and strings. Maps have no fixed size and can grow based on our need.
 
 For those who familiar with Lua, maps are basically the same as Lua's tables.
