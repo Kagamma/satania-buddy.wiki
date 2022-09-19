@@ -37,11 +37,11 @@ a = 5
 a += 2 * 5 
 // a = a + (2 * 5)
 
-b = 'a string' 
-// Assign a string to 'b'
+a = 'a string' 
+// 'a' is now stored a string instead
 
-b[0] = 'A' 
-// Replace char "a" with "A" in string 'b'
+a[2] = 'S' 
+// Replace char "s" with "S" in string 'a'
 
 c = [] 
 // Create an empty map and store its reference in 'c'
