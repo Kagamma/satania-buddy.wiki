@@ -15,13 +15,15 @@ talk('Hello, World!')
 
 **Types**
 ```
-string, number/boolean, map, null
+string, number/boolean, map, buffer, null
 ```
 Evil script is a dynamic language. This means that a variable can point to any type at runtime.
 
 Maps are the only data structure available in evil script that helps us create different types like arrays and dictionaries. Maps can be indexed with both numbers and strings. Maps have no fixed size and can grow based on our need.
 
 For those who familiar with Lua, maps are basically the same as Lua's tables.
+
+Buffer type is used to interface with DLL libraries written in native languages like C or Pascal.
 
 **Operators**
 ```
@@ -253,51 +255,51 @@ Get OS name\
 NOTE: After evil script switches it's memory model from reference counting to garbage collection,
 buffer_create function currently not working correctly.
 ```
-**buffer_create(size: number): number**\
+**buffer_create(size: number): buffer**\
 Create a new buffer. The result is a pointer point to the start of allocated memory.\
-**buffer_length(buffer: number): number**\
+**buffer_length(buffer: buffer): number**\
 Returns length of a buffer.\
-**buffer_u8_get(buffer: number): number**\
+**buffer_u8_get(buffer: buffer): number**\
 Get 1-byte unsigned data from buffer.\
-**buffer_i8_get(buffer: number): number**\
+**buffer_i8_get(buffer: buffer): number**\
 Get 1-byte data from buffer.\
-**buffer_u16_get(buffer: number): number**\
+**buffer_u16_get(buffer: buffer): number**\
 Get 2-byte unsigned data from buffer.\
-**buffer_i16_get(buffer: number): number**\
+**buffer_i16_get(buffer: buffer): number**\
 Get 2-byte data from buffer.\
-**buffer_u32_get(buffer: number): number**\
+**buffer_u32_get(buffer: buffer): number**\
 Get 4-byte unsigned data from buffer.\
-**buffer_i32_get(buffer: number): number**\
+**buffer_i32_get(buffer: buffer): number**\
 Get 4-byte data from buffer.\
-**buffer_u6_get4(buffer: number): number**\
+**buffer_u6_get4(buffer: buffer): number**\
 Get 8-byte unsigned data from buffer.\
-**buffer_i64_get(buffer: number): number**\
+**buffer_i64_get(buffer: buffer): number**\
 Get 8-byte data from buffer.\
-**buffer_f64_get(buffer: number): number**\
+**buffer_f64_get(buffer: buffer): number**\
 Get double-type data from buffer.\
-**buffer_u8_set(buffer: number; data: number): number**\
+**buffer_u8_set(buffer: buffer; data: number): number**\
 Write 1-byte unsigned data to buffer.\
-**buffer_i8_set(buffer: number; data: number): number**\
+**buffer_i8_set(buffer: buffer; data: number): number**\
 Write 1-byte data to buffer.\
-**buffer_u16_set(buffer: number; data: number): number**\
+**buffer_u16_set(buffer: buffer; data: number): number**\
 Write 2-byte unsigned data to buffer.\
-**buffer_i16_set(buffer: number; data: number): number**\
+**buffer_i16_set(buffer: buffer; data: number): number**\
 Write 2-byte data to buffer.\
-**buffer_u32_set(buffer: number; data: number): number**\
+**buffer_u32_set(buffer: buffer; data: number): number**\
 Write 4-byte unsigned data to buffer.\
-**buffer_i32_set(buffer: number; data: number): number**\
+**buffer_i32_set(buffer: buffer; data: number): number**\
 Write 4-byte data to buffer.\
-**buffer_u64_set(buffer: number; data: number): number**\
+**buffer_u64_set(buffer: buffer; data: number): number**\
 Write 8-byte unsigned data to buffer.\
-**buffer_i64_set(buffer: number; data: number): number**\
+**buffer_i64_set(buffer: buffer; data: number): number**\
 Write 8-byte data to buffer.\
-**buffer_f64_set(buffer: number; data: number): number**\
+**buffer_f64_set(buffer: buffer; data: number): number**\
 Write double-type data to buffer.\
-**string_to_buffer(s: string): number**\
+**string_to_buffer(s: string): buffer**\
 Returns pointer point to the first element of the string.\
-**buffer_to_string(b: number): string**\
+**buffer_to_string(b: buffer): string**\
 Copy buffer content to string.\
-**wbuffer_to_string(b: number): string**\
+**wbuffer_to_string(b: buffer): string**\
 Copy wbuffer content to string.
 
 ## Strings (UTF-8)
