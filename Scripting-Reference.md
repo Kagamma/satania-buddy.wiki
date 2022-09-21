@@ -19,11 +19,17 @@ string, number/boolean, map, buffer, null
 ```
 Evil script is a dynamic language. This means that a variable can point to any type at runtime.
 
+Numbers/Booleans are stored as 64-bit floating point number.
+
+Strings are by default in UTF-8 format.
+
 Maps are the only data structure available in evil script that helps us create different types like arrays and dictionaries. Maps can be indexed with both numbers and strings. Maps have no fixed size and can grow based on our need.
 
 For those who familiar with Lua, maps are basically the same as Lua's tables.
 
 Buffer type is used to interface with DLL libraries written in native languages like C or Pascal.
+
+Strings, Maps and Buffers are subject to automatic memory management. That means that you do not have to worry about allocation and deallocation of these data types.
 
 **Operators**
 ```
@@ -299,7 +305,7 @@ Copy buffer content to string.\
 **wbuffer_to_string(b: buffer): string**\
 Copy wbuffer content to string.
 
-## Strings (UTF-8)
+## Strings
 **numbers(s: string): map**\
 Convert words to map of numbers.
 - Input: two thousands five hundreds kg of stones arrived at ten o'clock
