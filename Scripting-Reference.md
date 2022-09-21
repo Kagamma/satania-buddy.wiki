@@ -27,7 +27,7 @@ Maps are the only data structure available in evil script that helps us create d
 
 For those who familiar with Lua, maps are basically the same as Lua's tables.
 
-Buffer type is used to interface with DLL libraries written in native languages like C or Pascal.
+Buffers are used to interface with DLL libraries written in native languages like C or Pascal. It is basically a space within the system memory that is used to store data for just about anything.
 
 Strings, Maps and Buffers are subject to automatic memory management. That means that you do not have to worry about allocation and deallocation of these data types.
 
