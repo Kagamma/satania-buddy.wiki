@@ -476,12 +476,12 @@ Tells Satania to talk. Supports a subset of HTML (bold, italic, colors, sizes). 
 The script engine will be blocked until all the text is shown on screen.\
 **notify(message: string)**\
 Shows a notification at top-left of the screen.\
-**ask(message: string; width, height: number)**\
+**ask(caption, message: string; width, height: number)**\
 Shows asking dialog. Supports HTML 4.01. _width_ and _height_ are optional parameters allows to change dialog's size.\
 Satania will be blocked until one answer is provided so make sure to provide at least 1 way to answer the question. Look at examples below for ways to provide answers.\
 Example #1:
 ```
-ask('
+ask('Ask', '
 <font color="red"><b>Are you sure?</b></font><br />
 <a href="Yes">Yes</a><br />
 <a href="No">No</a><br />
@@ -490,7 +490,7 @@ ask('
 ![image](https://user-images.githubusercontent.com/7451778/181904981-09e09a03-e7e1-466c-a743-c8d163c2c62a.png)\
 Example #2:
 ```
-ask('
+ask('Satania', '
 What do you think about me?<br />
 <form>
   <input style="width:100%" name="thought" value="Your answer" /><br />
