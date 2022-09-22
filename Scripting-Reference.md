@@ -503,8 +503,6 @@ What do you think about me?<br />
 Returns result value from ask(). If no answer is found, then it returns null.\
 For example #1, the result is a string, either _Yes_ or _No_, taken from _href_ attribute.\
 For example #2, the result is a map, which is _[ "thought": "Your answer" ]_.\
-**ask_hide**\
-Hide ask window\
 **process_run(process: string): string**\
 Run a process by name. Returns the same parameter passed to the function.\
 **process_is_running(process: string): boolean**\
