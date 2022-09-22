@@ -500,9 +500,11 @@ What do you think about me?<br />
 ```
 ![image](https://user-images.githubusercontent.com/7451778/181904113-fc4b3e03-76d8-406b-8b03-1baffcaa55a0.png)\
 **answer: any**\
-Returns result value from ask().\
+Returns result value from ask(). If no answer is found, then it returns null.\
 For example #1, the result is a string, either _Yes_ or _No_, taken from _href_ attribute.\
 For example #2, the result is a map, which is _[ "thought": "Your answer" ]_.\
+**ask_hide**\
+Hide ask window\
 **process_run(process: string): string**\
 Run a process by name. Returns the same parameter passed to the function.\
 **process_is_running(process: string): boolean**\
