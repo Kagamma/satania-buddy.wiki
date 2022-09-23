@@ -411,11 +411,11 @@ Encode URL element.\
 Decode URL element.\
 **url_open(url: string)**\
 Open an URL using default web browser.\
-**url_get(url: string): string**\
+**url_get(url: string; headers: string/map): string**\
 Retrieve HTML from URL.\
-**url_post(url: string; data: string/map): string**\
+**url_post(url: string; headers, data: string/map): string**\
 Make a POST request to URL.\
-**url_upload(url: string; data: string/map; field, file: string): string**\
+**url_upload(url: string; headers, data: string/map; field, file: string): string**\
 Upload a file to URL.\
 **url_is_success(url: string): boolean**\
 Check if url query (get, post, etc) is finished.\
