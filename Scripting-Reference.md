@@ -413,9 +413,9 @@ Decode URL element.\
 Open an URL using default web browser.\
 **url_get(url: string): string**\
 Retrieve HTML from URL.\
-**url_post(url: string; formdata: map): string**\
+**url_post(url: string; data: string/map): string**\
 Make a POST request to URL.\
-**url_upload(url: string; formdata: map; field, file: string): string**\
+**url_upload(url: string; data: string/map; field, file: string): string**\
 Upload a file to URL.\
 **url_is_success(url: string): boolean**\
 Check if url query (get, post, etc) is finished.\
