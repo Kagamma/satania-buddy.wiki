@@ -1,6 +1,6 @@
 ```
-Note: This wiki entry is for development version of satania-buddy
-and may contains information that doesn't exist in released version.
+Note: This wiki entry is for development version therefore it may contains information
+that doesn't exist in released version.
 ```
 
 ## What is this?
