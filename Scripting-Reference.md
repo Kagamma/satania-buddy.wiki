@@ -573,5 +573,5 @@ Set chat mode:
 
 **chat_result_get: string**\
 This function only useful when chat mode = CHATMODE_SCRIPT. Get chat message input by users, from Speech Recognition or from Chat dialog.\
-The chat state will be cleared once this function is called, so make sure to save the results somewhere.\
+Chat message will be cleared once this function is called, so make sure to save the results somewhere.\
 If no chat message is found, an empty string will be returned.
