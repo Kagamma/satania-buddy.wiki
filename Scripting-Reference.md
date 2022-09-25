@@ -15,7 +15,7 @@ talk('Hello, World!')
 
 **Include other scripts**
 ```
-#include 'path/to/script.evil'
+#include 'absolute/path/to/script.evil'
 ```
 
 **Types**
