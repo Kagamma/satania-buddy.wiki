@@ -1,3 +1,7 @@
+```
+Note: This wiki entry is for development version of satania-buddy and may contains information that doesn't exists in released version.
+```
+
 ## What is this?
 Evil script is a simple and lightweight scripting language, designed specially for satania-buddy. It's syntax is influenced by C, Pascal and Lua.
 
