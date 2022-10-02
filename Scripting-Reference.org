@@ -244,8 +244,11 @@ List of supported data types:
 
 ** Constants
 *PI: number*
+
 *true: number*
+
 *false: number*
+
 *name: string*
 
 ** Common functions
