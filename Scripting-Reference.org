@@ -401,7 +401,7 @@ List of supported data types:
 - Return year in number.
 *dt_month_get(dt: number): number*
 - Return month number.
-*dt_day_get(dt): number: number*
+*dt_day_get(dt: number): number: number*
 - Return day number.
 *dt_hour_get(dt: number): number*
 - Return hour number.
