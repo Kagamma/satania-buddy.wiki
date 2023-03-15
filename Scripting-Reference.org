@@ -61,12 +61,12 @@ Operator                         Precedence
 #+end_example
 
 #+begin_example
-Bitwise operator Description
-================ ===========
- &                and
- |                or
- ~                xor
- !                not
+Bitwise operator     Description
+==================== ===========
+ &                    and
+ |                    or
+ ~                    xor
+ !                    not
 #+end_example
 
 *Variable declarations / assignments*
@@ -261,6 +261,8 @@ List of supported data types:
 
 *name: string*
 
+*meta: map*
+
 ** Common functions
 *typeof(v: any): string*
 - Returns type of variable (number / string / map / array / buffer / null).
@@ -289,6 +291,10 @@ List of supported data types:
 *sign(n: number): number*
 
 *round(n: number): number*
+
+*floor(n: number): number*
+
+*ceil(n: number): number*
 
 *sin(n: number): number*
 
@@ -385,6 +391,8 @@ List of supported data types:
 - Returns uppercase string.
 *string_lowercase(s: string): string*
 - Returns lowercase string.
+*string_trim(s: string): string*
+- Trim string.
 *string_format(s: string; subs: map): string*
 - Replace a string with contents from map
   + Example: ~string_format('{0} is {1} gold', ['Key', 500])~ => Key is 500 gold
