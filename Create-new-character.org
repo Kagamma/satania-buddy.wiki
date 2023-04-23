@@ -11,6 +11,7 @@ scripts
     system
       loading-start.evil
       loading-stop.evil
+      drop-files.evil
     main.evil
     meta.json
 sprites
@@ -19,7 +20,7 @@ sprites
     sprites.png
 #+end_example
 - ~main.evil~ is the main script. It will be executed when your character is loaded, and when your character finish executing another script.
-- ~meta.json~ is optional, it is mainly used to set up character's name, and other constants needed to access within scripts. A basic ~meta.json~
+- ~meta.json~ is optional, it is mainly used to set up character's name, and other configurations needed to access within scripts. A basic ~meta.json~
 #+begin_example
 {
   "name": "You character's name"
@@ -30,7 +31,11 @@ Any ~.evil~ scripts in ~menu~ directory will appears on ~Scripts~ menu. For exam
 
 [[https://user-images.githubusercontent.com/7451778/161190869-405255ec-d368-4a1f-8d78-94b5c072d3f7.png]]
 
-Any scripts in ~system~ is used by the app. Currently the app expects ~loading-start.evil~ for loading animation, and ~loading-stop.evil~ to tell your character to stop loading animation when the app finish a task. These two scripts are optional and you can leave them empty.
+Any scripts in ~system~ is used by the app. Currently the app expects:
+- ~loading-start.evil~ for loading animation
+- ~loading-stop.evil~ to tell your character to stop loading animation when the app finish a task.
+- ~drop-files~ triggers when users drag files onto the character's touch panel. Files is stored in ~drop_files~ constant.
+These scripts are optional and no need for the app to work.
 
 ~sprites.plist~ and ~sprites.png~ are character's spritesheet in Cocos2D format.
 
@@ -47,8 +52,8 @@ There're however a few limitations that you need to aware when choosing a format
 
 ** Prepare animations
 For each spritesheet/model, ~satania-buddy~ expects 2 default animations:
-- ~talking-loop~ is used when character is talking.
-- ~talking-finish~ is used when character is done talking. This is usually used to set the lips close in skeletal models.
+- ~talk_loop~ is used when character is talking.
+- ~talk_finish~ is used when character is done talking. This is usually used to set the lips close in skeletal models.
 
 You can of course change these default talking animations via script, see ~sprite_animation_talk_set~ in [[https://github.com/Kagamma/satania-buddy/wiki/Scripting-Reference][Scripting Reference]]
 
