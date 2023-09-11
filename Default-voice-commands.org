@@ -1,6 +1,6 @@
-/This page document default voice commands come with Satania. You can also find these commands by opening Rules dialog/
+/This page document default voice commands come with Satania. You can also find these commands by opening Rules dialog
 
-/The use of Voice commands requires Rules feature to be enabled./
+The use of Voice commands requires Rules feature to be enabled./
 
 ** Create new Reminder
 - Make an appointment
