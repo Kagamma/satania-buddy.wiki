@@ -905,6 +905,8 @@ What do you think about me?<br />
 - Loads a model (supports X3D, Spine, images, glTF, Cocos2D, Starling) in /data/sprites/current_character/
 *sprite_animation_speed_set(animation_name: string, total_time:
 number)*
+*sprite_animation_exists(animation_name: string): boolean*
+- Checks if an animation exists or not.
 *sprite_animation_speed_set(animation_name: string, time: number)*
 - Sets animation's interval in seconds.
 *sprite_animation_play(animation_name: string, loop: boolean = false)*
@@ -1037,7 +1039,10 @@ set('new_flag', 'Data')
 - If no chat message is found, an empty string will be returned.
 
 *chat_history_get(): array*
-- Retursn array of chat message. Each item has the following format: { name: string, message: string, timestamp: string }
+- Returns array of chat message. Each item has the following format: { name: string, message: string, timestamp: string }
+
+*chat_bubble_get(): string*
+- Gets the current text in chat bubble.
 
 ** About Evil script compiler
 - The compiler itself is a one-pass compiler. It follows Niklaus Wirth's design, completely skips AST generation and generates binary directly.
