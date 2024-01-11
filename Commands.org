@@ -1,6 +1,6 @@
 Commands is the new system, intended to replace Rules.
 
-Similar to Rules, Commands enable you to assign actions (using patterns) to Satania. You can command her through Chat or Speech Recognition, and she will randomly select a response that closely matches the specified patterns.
+Similar to Rules, Commands enable you to assign actions (using patterns) to Satania. You can command her through Chat or Speech Recognition, and she will execute command that closely matches the specified patterns.
 
 Unlike Rules, which functions universally, Commands only work when users interact with koboldcpp, oobabooga, ChatGPT, and WolframAlpha services. Also, unlike Rules, Commands doesn't intervene with the chat itself. You can safely enable Commands while using the mentioned services.
 
