@@ -11,7 +11,7 @@ To enable or disable Commands, go to ~Settings > General~.
 [[https://github-production-user-asset-6210df.s3.amazonaws.com/7451778/295844110-ac53f46e-ddf4-44e7-aa9d-db5e4ace76f9.png]]
 
 1. Name: Used for searching only.
-2. Similarity Score: The default value is 0.7. We consider the text similar to one of the commands if their cosine similarity score is equal to or higher than this value (see [Cosine Similarity](https://en.wikipedia.org/wiki/Cosine_similarity)).
+2. Similarity Score: The default value is 0.7. We consider the text similar to one of the commands if their cosine similarity score is equal to or higher than this value (see [[https://en.wikipedia.org/wiki/Cosine_similarity][Cosine similarity]])
 3. Need Confirmation: When enabled, this command requires Yes/No confirmation from users before executing.
 4. Enable: Allows you to enable or disable the command.
 5. Patterns: Used for comparison. If one of the patterns has a similarity score higher than the Similarity Score, the script is executed.
