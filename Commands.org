@@ -1,0 +1,19 @@
+Commands is the new system, intended to replace Rules.
+
+Similar to Rules, Commands enable you to assign actions (using patterns) to Satania. You can command her through Chat or Speech Recognition, and she will randomly select a response that closely matches the specified patterns.
+
+Unlike Rules, which functions universally, Commands only work when users interact with koboldcpp, oobabooga, ChatGPT, and WolframAlpha services. Also, unlike Rules, Commands doesn't intervene with the chat itself. You can safely enable Commands while using the mentioned services.
+
+To enable or disable Commands, go to ~Settings > General~.
+
+[[https://github-production-user-asset-6210df.s3.amazonaws.com/7451778/295844110-ac53f46e-ddf4-44e7-aa9d-db5e4ace76f9.png]]
+
+1. Name: Used for searching only.
+2. Similarity Score: The default value is 0.7. We consider the text similar to one of the commands if their cosine similarity score is equal to or higher than this value (see [Cosine Similarity](https://en.wikipedia.org/wiki/Cosine_similarity)).
+3. Need Confirmation: When enabled, this command requires Yes/No confirmation from users before executing.
+4. Enable: Allows you to enable or disable the command.
+5. Patterns: Used for comparison. If one of the patterns has a similarity score higher than the Similarity Score, the command is executed.
+6. Script: The script that will be executed.
+7. Delete Command: Removes the command.
+8. Execute Script: Intended for testing.
+
