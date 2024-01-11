@@ -4,6 +4,8 @@ Similar to Rules, Commands enable you to assign actions (using patterns) to Sata
 
 Unlike Rules, which functions universally, Commands only work when users interact with koboldcpp, oobabooga, ChatGPT, and WolframAlpha services. Also, unlike Rules, Commands doesn't intervene with the chat itself. You can safely enable Commands while using the mentioned services.
 
+Commands is implemented in Evil script, located in https://github.com/Kagamma/satania-buddy-data/blob/master/scripts/libs/bert/commands.evil 
+
 To enable or disable Commands, go to ~Settings > General~.
 
 [[https://github-production-user-asset-6210df.s3.amazonaws.com/7451778/295844110-ac53f46e-ddf4-44e7-aa9d-db5e4ace76f9.png]]
